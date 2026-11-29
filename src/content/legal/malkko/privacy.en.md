@@ -50,7 +50,7 @@ The leaderboard shows the **nickname** chosen at sign-up, never the name or emai
 
 Malkko sends your learning text, relevant prior conversation, assessment summaries, and related learning context to external AI services to generate exercises and responses. Keeping the main learning database on an Operator-managed server **does not mean that all processing happens on your device or within Korea**.
 
-Malkko may use AI services from **OpenAI**, **Anthropic (Claude)**, or both. Providers may differ by feature or be used as fallbacks during outages. If we access Claude through an intermediary platform, we will verify which entities receive the data and what each does with it.
+AI processing for signed-up accounts uses only the **OpenAI** business API (requests are sent with OpenAI's response storage turned off). Only accounts the Operator designates (the Operator and invited acquaintances) may also use **Anthropic (Claude)** and **Google (Gemini, Antigravity)**; those users are told about these providers when their account is issued.
 
 Before sending personal data, we will disclose the details below for each active or fallback provider. If a recipient is added or international transfer terms change, we will notify users in advance. Where consent is the basis for the transfer, we will obtain consent again for the revised terms.
 
