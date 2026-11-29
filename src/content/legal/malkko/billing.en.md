@@ -1,13 +1,27 @@
 ---
 title: Paid Service & Billing Terms
 type: billing
-status: draft
-lastUpdated: 2026-10-15
+status: published
+effectiveDate: 2026-11-29
+lastUpdated: 2026-11-29
 ---
 
-This **draft** describes proposed transaction terms for future paid **Malkko** products from **smulsmul**, represented by Beomjun Kang, Business Registration No. 815-31-01725.
+These terms apply to purchases of paid **Malkko** products from **smulsmul**, represented by Beomjun Kang, Business Registration No. 815-31-01725.
 
-**Paid products, recurring billing, and payment-method registration are not currently available.** This document does not create a paid contract or authorise a charge. Prices, allowances, payment channels, mandatory seller information, and working consent, cancellation, and refund procedures must be finalised before it takes effect.
+## Product
+
+| Item | Details |
+|---|---|
+| Product | Malkko Premium |
+| Type | One-month auto-renewing subscription |
+| Sales channels | Google Play (Android), App Store (iOS). No web payments |
+| Price | The store price shown at purchase (tax included) |
+| Features | Unlimited personalised lessons, AI tutor conversations, free conversation with summaries, repeat assessments |
+| Free account | One level assessment, one personalised trial lesson |
+| Payment and renewal | Charged to the store account when the purchase is confirmed; renews on the same terms unless cancelled at least 24 hours before the current period ends |
+| Cancellation and refunds | Store subscription management (cancellation), the store refund process, or the contact below |
+
+Technical ceilings in the Terms of Service, such as 400 AI requests per account per day, and short-term request limits still apply during a subscription.
 
 ## 1. Before purchase
 
@@ -38,9 +52,9 @@ Uncertain payment status must be checked to prevent duplicate charges. Payment r
 
 ## 4. Allowances, deductions, and limits
 
-The proposed default is to deduct paid allowance only for a **successfully generated result delivered to the user**. Errors, timeouts, duplicate processing, internal retries, and undelivered results must not create duplicate deductions. Incorrect deductions are restored. Product-specific units must be stated before purchase.
+The default is to deduct paid allowance only for a **successfully generated result delivered to the user**. Errors, timeouts, duplicate processing, internal retries, and undelivered results must not create duplicate deductions. Incorrect deductions are restored. Product-specific units must be stated before purchase.
 
-The preparation environment's 400-request daily ceiling counts some failures. It is not an implemented paid-allowance ledger. **Request counts must not be sold as paid entitlements before delivery, deduction, and restoration have been verified.**
+The daily ceiling of 400 AI requests per account is a technical limit. Paid allowance and deduction rules are shown at checkout.
 
 At a limit, the user is shown the reset time or an optional purchase route. No excess charge is made without separate consent. Short-term security limits are distinct from total purchased allowance. If Operator-side limits make that allowance materially unusable, appropriate extension or refund arrangements apply.
 
@@ -48,9 +62,9 @@ At a limit, the user is shown the reset time or an optional purchase route. No e
 
 Cancelling renewal **prevents the next charge**. It is distinct from immediate refund of the current period and does not replace statutory withdrawal or termination rights.
 
-Users may request renewal cancellation, termination, or refunds through the disclosed management route or **smulsmul2020@gmail.com**. Receipt time and the effect on the next charge must be confirmed. Improper extra charges caused by processing delay are corrected.
+Renewal can be cancelled in Google Play or App Store **subscription management**; the Malkko Premium screen in the app links there. Refunds can be requested through the store's refund process or **smulsmul2020@gmail.com**. Receipt time and the effect on the next charge must be confirmed. Improper extra charges caused by processing delay are corrected.
 
-Cancellation must not be unreasonably more difficult than subscribing. Account deletion requests must include a subscription-status check; uninstalling the app is not represented as cancelling a subscription.
+Cancellation must not be unreasonably more difficult than subscribing. **Uninstalling the app or deleting the account does not cancel a subscription**; the app says so before account deletion.
 
 ## 6. Statutory withdrawal and non-performance
 
@@ -63,16 +77,14 @@ Statutory remedies for delivery that differs from advertising or contract terms 
 ## 7. Refunds and settlement
 
 1. For valid statutory withdrawal, the Operator fulfils the refund duty within **three business days** from the legally specified starting point and promptly requests cancellation or repayment through the original payment provider. A provider's posting schedule is explained separately and does not extend the Operator's legal deadline.
-2. The proposed default for early termination of a time-based product is **actual amount paid × remaining undelivered period ÷ total agreed period**. Applicable legal settlement or compensation rules, or more favourable conditions, take precedence.
+2. The default for early termination of a time-based product is **actual amount paid × remaining undelivered period ÷ total agreed period**. Applicable legal settlement or compensation rules, or more favourable conditions, take precedence.
 3. If separate usage-based or prepaid products are introduced, a reasonable unused-balance formula and expiry and refund rules must be disclosed before purchase. Time and usage deductions must not be applied twice to the same supplied portion.
 4. Used portions are not unexpectedly repriced at a higher list price on refund. Arbitrary penalties do not apply to Operator-caused non-performance or closure.
 5. Overpayments and duplicate charges are returned after verification. Refunds normally use the original payment method; unavoidable alternatives require agreement.
 
-An automatic refund system is not represented as already implemented. Request handling, access changes, calculation, payment reversal, and result notices must be verified with the actual payment channel before paid service begins.
-
 ## 8. Outages and attacks
 
-Confirmed inability to use core paid functions is investigated under the Service Operations & Outage Policy. The proposed default remedy is an **extension for the confirmed undelivered time or refund of the corresponding amount**, with the user's preference confirmed. More favourable applicable law, dispute-resolution standards, or individual agreements prevail.
+Confirmed inability to use core paid functions is investigated under the Service Operations & Outage Policy. The default remedy is an **extension for the confirmed undelivered time or refund of the corresponding amount**, with the user's preference confirmed. More favourable applicable law, dispute-resolution standards, or individual agreements prevail.
 
 An existing refund right is not replaced by expiring credits without consent. Provider outages and DDoS attacks require separate assessment of undelivered-service settlement and damages liability. No undisclosed uptime percentage or uninterrupted 24-hour availability is promised.
 
@@ -84,9 +96,9 @@ A planned closure normally receives 30 days' notice. Sales and renewals extendin
 
 ## 10. App-market purchases
 
-If app-market payments are introduced, the purchase interface will explain that channel's subscription management, cancellation, and refund procedures. The respective roles of the market and Operator will be stated and verification supported. Market policies do not create a blanket exemption from mandatory Korean consumer protections.
+Malkko Premium is sold only through Google Play and App Store in-app purchases. Each store handles payment approval, charging, renewal, and store refunds; the Operator queries the store for subscription status to provide the features. The purchase screen and these terms explain subscription management, cancellation, and refund requests, and the Operator supports any verification needed. Market policies do not create a blanket exemption from mandatory Korean consumer protections.
 
-This document does not imply that web, Apple, or Google payments are currently supported.
+A subscription paid with the same store account can be relinked with "Restore purchases" in the app. A subscription already linked to another Malkko account is not moved to a different account.
 
 ## 11. Records, support, and disputes
 

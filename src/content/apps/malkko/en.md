@@ -3,8 +3,8 @@ name: Malkko
 tagline: A little English, in your own words, every day
 icon: /images/malkko/icon.png
 supportEmail: smulsmul2020@gmail.com
-status: preview
-availabilityNote: Malkko is preparing for launch with invited accounts. Public registration, store downloads, and paid checkout are not available yet.
+status: released
+availabilityNote: Sign up with a Google or Apple account and try a level assessment and a trial lesson for free.
 order: 5
 themeColor: '#FF7A2F'
 features:
@@ -35,10 +35,10 @@ For example, after making “I got up early yesterday,” you might try “Did h
 
 ## Before you use Malkko
 
-Free conversation currently uses **text**. AI assessments and feedback support practice; they do not certify a test score or guarantee a learning outcome.
+Malkko uses **generative AI** to create assessment prompts, English corrections, practice exercises, and text conversation replies. Free conversation currently uses **text**. AI assessments and feedback support practice; they do not certify a test score or guarantee a learning outcome.
 
-Your learning text and relevant conversation context are sent to **external AI services** to generate feedback. Avoid entering real names, contact details, health information, workplace secrets, or other information unnecessary for practice. See the Privacy Policy below for details.
+Your learning text and relevant conversation context are sent to **external AI services** to generate feedback. Avoid entering real names, contact details, health information, workplace secrets, or other information unnecessary for practice. See the Generative AI Notice and Privacy Policy below for details.
 
-No paid product is currently offered. Subscription prices, allowances, and a launch date have not been finalised. Purchase conditions will be provided before any paid service is introduced.
+A free account includes one level assessment and one personalised trial lesson. Daily personalised lessons, the AI tutor, and free conversation come with **Malkko Premium**, an auto-renewing app-store subscription; the price is shown at purchase. Malkko is for adults aged 19 or older.
 
-See **Support** below for invitation and service enquiries.
+See **Support** below for account deletion and service enquiries.

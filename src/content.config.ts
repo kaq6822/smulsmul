@@ -35,7 +35,7 @@ const legal = defineCollection({
   schema: z
     .object({
       title: z.string(),
-      type: z.enum(['privacy', 'terms', 'billing', 'operations']),
+      type: z.enum(['privacy', 'terms', 'ai', 'billing', 'operations']),
       status: z.enum(['published', 'draft']).default('published'),
       effectiveDate: z.coerce.date().optional(),
       lastUpdated: z.coerce.date().optional(),
