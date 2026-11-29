@@ -40,7 +40,7 @@ The current technical ceiling is 400 AI requests per account per day, resetting 
 
 AI assessments and corrections are practice aids rather than official exam results. Free conversation is currently text-based. To ask for a feedback review, share the relevant screen and only the minimum necessary context.
 
-To report an inappropriate AI reply, email us with the subject “Malkko AI result report.” Include the feature, time, relevant excerpt, and reason. Remove personal information before sending.
+You can report an inappropriate or wrong AI reply right in the app with **Report** under the reply. To report by email, use the subject “Malkko AI result report.” Include the feature, time, relevant excerpt, and reason. Remove personal information before sending.
 
 ## Subscriptions and payments
 
@@ -50,7 +50,14 @@ Malkko Premium is a one-month auto-renewing subscription in Google Play and the 
 
 See the Generative AI Notice, Privacy Policy, Terms of Service, Paid Service & Billing Terms, and Service Operations & Outage Policy in the app's policy navigation.
 
-- Operator: smulsmul
+## Business information
+
+- Business name: smulsmul
 - Representative and privacy contact: Beomjun Kang
 - Business Registration No.: 815-31-01725
+<!-- TODO (before launch): fill in after mail-order business registration; keep the app build values (SELLER_*) and store listings in sync.
+- Mail-order business registration No.:
+- Address:
+- Phone:
+-->
 - Email: smulsmul2020@gmail.com

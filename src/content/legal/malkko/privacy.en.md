@@ -24,6 +24,7 @@ Accounts are created by **signing up with a Google or Apple account**. We never 
 | Authentication and abuse prevention | Session token hash, creation, expiry and last-use times, last login, failed attempts and lock status, request counts and time windows | Contract performance and service security. Any separate legitimate-interest ground requires an assessment of necessity, proportionality, and individual rights |
 | Learning input | Assessment answers, practice attempts and revisions, coaching and free-conversation text, saved words and context | Delivering requested assessments, exercises, feedback, conversations, and reviews |
 | Learning results | AI responses and summaries, estimated level, learning type, scores and error categories, plans and progress, memory cards and review times, streaks, learning events, related conversation identifiers | Personalised learning and continuity, as necessary for the service contract |
+| AI reply reports | The reported AI reply, feature, reason and note, report and handling times | Reviewing and improving inappropriate or wrong AI output. Deleted with the account |
 | Support | Sender email, account identifiers, messages and attachments supplied by the user, handling records | Responding to requests, verifying ownership, and resolving disputes, on the relevant request or legal ground |
 | Connection and operations | Request times, errors and processing status, and technical connection data such as IP addresses | Communication, troubleshooting, and security |
 
@@ -62,6 +63,8 @@ Before providing the production AI features, we will verify the actual contract 
 | Countries, timing, method | Actual destination countries, when requests are transmitted, and encrypted network transmission |
 | Purposes and periods | Feedback generation, retention of inputs, outputs and safety logs, deletion and training settings |
 | Grounds and rights | Applicable transfer ground, refusal procedure and effects on service availability |
+
+At sign-up we ask for consent to the **international transfer of personal data for AI processing** separately from consent to collection and use. Accounts the Operator creates by invitation receive the same notice when the account is issued.
 
 If you do not want further AI transfers, stop submitting learning text and request suspension or deletion. AI learning features may be unavailable without these transfers; this does not prevent you from exercising rights over existing data.
 
