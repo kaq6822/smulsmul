@@ -1,13 +1,14 @@
 ---
 title: Terms of Service
 type: terms
-status: draft
-lastUpdated: 2026-10-15
+status: published
+effectiveDate: 2026-11-26
+lastUpdated: 2026-11-26
 ---
 
 These terms govern **Malkko**, provided by **smulsmul**, represented by Beomjun Kang, Business Registration No. 815-31-01725 (“Operator”). Contact: **smulsmul2020@gmail.com**.
 
-Malkko is currently **preparing for launch with invited accounts**. Public registration and paid checkout are unavailable. This draft is not yet effective and does not represent consent or payment features as already implemented.
+Malkko is available by invitation. Public registration and paid checkout are unavailable.
 
 ## 1. Service and related documents
 
@@ -19,7 +20,7 @@ The Privacy Policy governs personal data. If paid products are introduced, the P
 
 An agreement is formed after the user receives the terms and required notices, accepts them, and the Operator approves account access. Merely visiting a page is not acceptance.
 
-The initial launch is for adults aged 19 or older. Accounts are currently administrator-created. An appropriate account-issuance process must check eligibility and intent to use the service. Users requiring special legal consent or protection will not be recruited without the required process.
+Malkko is available to adults aged 19 or older. Accounts are currently administrator-created. An appropriate account-issuance process must check eligibility and intent to use the service. Users requiring special legal consent or protection will not be recruited without the required process.
 
 ## 3. Accounts
 
@@ -33,7 +34,8 @@ The Operator may create accounts, adjust roles, reset passwords, or deactivate a
 2. Output can be inaccurate or inappropriate. You may request a review and should not use it as the sole basis for important educational or employment decisions.
 3. Levels, scores, and learning types are practice aids, not official CEFR or OPIc certification, an examination body's assessment, or a guarantee of outcomes.
 4. Current free conversation is text-based; live voice conversation and pronunciation assessment are not represented as available.
-5. The leaderboard can show display names and some learning results to other signed-in users. Section 4 of the Privacy Policy explains the fields and changes required before launch.
+5. The leaderboard can show display names and some learning results to other signed-in users. Section 4 of the Privacy Policy explains the fields that are visible.
+6. You may report inaccurate or inappropriate AI results or request a review as described in the Generative AI Notice. See the Privacy Policy and in-app disclosures for permission to share personal data with external AI providers and how to withdraw it.
 
 ## 5. Input and intellectual property
 
@@ -57,7 +59,7 @@ Report security issues without exploiting them or accessing other users' data. L
 
 ## 7. Usage and restrictions
 
-The preparation environment currently has a technical ceiling of **400 AI requests per account per day**, plus short-term limits by feature. The daily window resets at **9:00 a.m. Korea Standard Time**. A visible message does not always correspond to one AI processing request. Counting occurs at request time, so some failures and retries may count. This is not a paid allowance or billing rule.
+Malkko applies a technical ceiling of **400 AI requests per account per day**, plus short-term limits by feature. The daily window resets at **9:00 a.m. Korea Standard Time**. A visible message does not always correspond to one AI processing request. Counting occurs at request time, so some failures and retries may count. This is not a paid allowance or billing rule.
 
 The Operator may restrict features or accounts for security threats, prohibited conduct, or an objectively necessary protective measure, using the minimum scope and duration. Normally, notice explains the reason, scope, duration, restoration conditions, and appeal process in advance. Urgent restrictions may precede notice, which must follow without delay.
 
@@ -87,7 +89,7 @@ After a planned closure is announced, new sales and automatic renewals covering 
 
 The Operator is responsible for legal liability arising from its intent or negligence. These terms do not exclude liability for intent, gross negligence, privacy obligations, or mandatory law.
 
-Claims of circumstances beyond reasonable control are assessed against the cause, foreseeability, safeguards, response, and harm. Liability for damages and settlement for paid service not delivered are distinct. Free or preparation-stage status does not create a blanket exemption.
+Claims of circumstances beyond reasonable control are assessed against the cause, foreseeability, safeguards, response, and harm. Liability for damages and settlement for paid service not delivered are distinct. Free access does not create a blanket exemption.
 
 Contact the Operator first to seek resolution. Consumer, content, and privacy mediation channels remain available. Korean law applies, and jurisdiction follows applicable law. Mandatory protections available to the user are preserved.
 

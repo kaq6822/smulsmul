@@ -1,22 +1,22 @@
 ---
 title: Service Operations & Outage Policy
 type: operations
-status: draft
-lastUpdated: 2026-10-15
+status: published
+effectiveDate: 2026-11-26
+lastUpdated: 2026-11-26
 ---
 
-This **pre-launch draft** describes usage limits, maintenance, outages, attacks, and closure for **Malkko**, provided by **smulsmul**. The Privacy Policy and applicable law also govern privacy incidents. Paid-service provisions apply only after paid products and the relevant agreement are introduced.
+This policy describes usage limits, maintenance, outages, attacks, and closure for **Malkko**, provided by **smulsmul**. The Privacy Policy and applicable law also govern privacy incidents. Paid-service provisions apply only after paid products and the relevant agreement are introduced.
 
 ## 1. Current availability
 
 - Administrators create invited accounts. Public registration and paid checkout are unavailable.
 - Current English learning is text-based and depends on external AI, networks, and the operating server.
 - No separate uptime SLA or uninterrupted availability commitment is being sold.
-- Paid-allowance deductions, automatic refunds, and automatic data export are not represented as implemented.
 
 ## 2. Usage limits
 
-The preparation environment has a common limit of **400 AI requests per account per day**, resetting at **9:00 a.m. Korea Standard Time**, alongside short-term limits by feature. Request counts can differ from delivered results and include some failures and retries.
+Malkko applies a common limit of **400 AI requests per account per day**, resetting at **9:00 a.m. Korea Standard Time**, alongside short-term limits by feature. Request counts can differ from delivered results and include some failures and retries.
 
 You may need to retry later after a limit or during a processing queue. Automated attempts to evade limits are prohibited. Before any paid service begins, technical safeguards, paid counting, deduction, restoration, and limit behaviour must be separately disclosed.
 
@@ -58,15 +58,15 @@ Where an attack causes interruption or loss of functionality for **two hours or 
 
 Notices include known timing, causes and harm, response progress, protective user actions, remedies, and contact details. If causes are unknown, confirmed facts are notified first and updated when more is established.
 
-Accounts currently have no registered email or telephone field. A lawful individual-notice channel must be established before launch. Website substitution is used only where legally permitted, such as a justified inability to identify contact information, and for the required period. A generic public notice does not replace every individual notification.
+Accounts currently have no registered email or telephone field. We notify users individually as required by law. Website substitution is used only where legally permitted, such as a justified inability to identify contact information, and for the required period. A generic public notice does not replace every individual notification.
 
 Separate personal-data breach notification and reporting duties are also assessed and met. This policy and internal targets do not extend statutory deadlines.
 
 ## 7. Restoration and refunds
 
-There is no paid amount to refund for the current free preparation service. The Operator explains feasible restoration and learning adjustments. Free access does not exempt security and privacy duties or legal liability arising from fault.
+There is no paid amount to refund for the current free service. The Operator explains feasible restoration and learning adjustments. Free access does not exempt security and privacy duties or legal liability arising from fault.
 
-After paid launch, confirmed core-feature non-delivery is assessed against the affected period, allowance, and contract. The proposed default is an **extension for the undelivered time or refund of the corresponding amount**, with the user's preference confirmed. Incorrect deductions for undelivered results are restored.
+For a paid product, confirmed core-feature non-delivery is assessed against the affected period, allowance, and contract. The default is an **extension for the undelivered time or refund of the corresponding amount**, with the user's preference confirmed. Incorrect deductions for undelivered results are restored.
 
 More favourable applicable law, dispute-resolution standards, or separate agreements prevail. The cause alone does not justify rejecting all refunds. Cash refund rights are not replaced by credits without consent. Calculations, request routes, and deadlines also follow the Paid Service & Billing Terms.
 

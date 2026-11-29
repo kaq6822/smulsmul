@@ -1,10 +1,10 @@
 ---
-lastUpdated: 2026-10-15
+lastUpdated: 2026-11-26
 ---
 
 ## Access and invitations
 
-Malkko is **preparing for launch with invited accounts**. Public registration, store downloads, and paid checkout are not available yet. You can ask about invitation availability by email. An enquiry does not guarantee an account or a launch date.
+Malkko is available by invitation. Public registration, app store downloads, and paid checkout are unavailable. For invitation enquiries, contact us at the address below.
 
 **smulsmul2020@gmail.com**
 
@@ -32,11 +32,13 @@ The current technical ceiling is 400 AI requests per account per day, resetting 
 
 AI assessments and corrections are practice aids rather than official exam results. Free conversation is currently text-based. To ask for a feedback review, share the relevant screen and only the minimum necessary context.
 
+To report an inappropriate AI reply, email us with the subject “Malkko AI result report.” Include the feature, time, relevant excerpt, and reason. Remove personal information before sending.
+
 ## Payments and policies
 
 No paid product is currently offered. Prices, allowances, cancellation, and refund terms will be disclosed separately before any future purchase.
 
-See the Privacy Policy, Terms of Service, Paid Service & Billing Terms, and Service Operations & Outage Policy in the app's policy navigation. These documents are currently drafts; effective dates will be announced later.
+See the Generative AI Notice, Privacy Policy, Terms of Service, Paid Service & Billing Terms, and Service Operations & Outage Policy in the app's policy navigation.
 
 - Operator: smulsmul
 - Representative and privacy contact: Beomjun Kang

@@ -1,13 +1,14 @@
 ---
 title: Paid Service & Billing Terms
 type: billing
-status: draft
-lastUpdated: 2026-10-15
+status: published
+effectiveDate: 2026-11-26
+lastUpdated: 2026-11-26
 ---
 
-This **draft** describes proposed transaction terms for future paid **Malkko** products from **smulsmul**, represented by Beomjun Kang, Business Registration No. 815-31-01725.
+These terms apply to purchases of paid **Malkko** products from **smulsmul**, represented by Beomjun Kang, Business Registration No. 815-31-01725.
 
-**Paid products, recurring billing, and payment-method registration are not currently available.** This document does not create a paid contract or authorise a charge. Prices, allowances, payment channels, mandatory seller information, and working consent, cancellation, and refund procedures must be finalised before it takes effect.
+**No paid products are currently available.** If offered, purchase conditions will be shown at checkout.
 
 ## 1. Before purchase
 
@@ -38,9 +39,9 @@ Uncertain payment status must be checked to prevent duplicate charges. Payment r
 
 ## 4. Allowances, deductions, and limits
 
-The proposed default is to deduct paid allowance only for a **successfully generated result delivered to the user**. Errors, timeouts, duplicate processing, internal retries, and undelivered results must not create duplicate deductions. Incorrect deductions are restored. Product-specific units must be stated before purchase.
+The default is to deduct paid allowance only for a **successfully generated result delivered to the user**. Errors, timeouts, duplicate processing, internal retries, and undelivered results must not create duplicate deductions. Incorrect deductions are restored. Product-specific units must be stated before purchase.
 
-The preparation environment's 400-request daily ceiling counts some failures. It is not an implemented paid-allowance ledger. **Request counts must not be sold as paid entitlements before delivery, deduction, and restoration have been verified.**
+The daily ceiling of 400 AI requests per account is a technical limit. Paid allowance and deduction rules are shown at checkout.
 
 At a limit, the user is shown the reset time or an optional purchase route. No excess charge is made without separate consent. Short-term security limits are distinct from total purchased allowance. If Operator-side limits make that allowance materially unusable, appropriate extension or refund arrangements apply.
 
@@ -63,16 +64,14 @@ Statutory remedies for delivery that differs from advertising or contract terms 
 ## 7. Refunds and settlement
 
 1. For valid statutory withdrawal, the Operator fulfils the refund duty within **three business days** from the legally specified starting point and promptly requests cancellation or repayment through the original payment provider. A provider's posting schedule is explained separately and does not extend the Operator's legal deadline.
-2. The proposed default for early termination of a time-based product is **actual amount paid × remaining undelivered period ÷ total agreed period**. Applicable legal settlement or compensation rules, or more favourable conditions, take precedence.
+2. The default for early termination of a time-based product is **actual amount paid × remaining undelivered period ÷ total agreed period**. Applicable legal settlement or compensation rules, or more favourable conditions, take precedence.
 3. If separate usage-based or prepaid products are introduced, a reasonable unused-balance formula and expiry and refund rules must be disclosed before purchase. Time and usage deductions must not be applied twice to the same supplied portion.
 4. Used portions are not unexpectedly repriced at a higher list price on refund. Arbitrary penalties do not apply to Operator-caused non-performance or closure.
 5. Overpayments and duplicate charges are returned after verification. Refunds normally use the original payment method; unavoidable alternatives require agreement.
 
-An automatic refund system is not represented as already implemented. Request handling, access changes, calculation, payment reversal, and result notices must be verified with the actual payment channel before paid service begins.
-
 ## 8. Outages and attacks
 
-Confirmed inability to use core paid functions is investigated under the Service Operations & Outage Policy. The proposed default remedy is an **extension for the confirmed undelivered time or refund of the corresponding amount**, with the user's preference confirmed. More favourable applicable law, dispute-resolution standards, or individual agreements prevail.
+Confirmed inability to use core paid functions is investigated under the Service Operations & Outage Policy. The default remedy is an **extension for the confirmed undelivered time or refund of the corresponding amount**, with the user's preference confirmed. More favourable applicable law, dispute-resolution standards, or individual agreements prevail.
 
 An existing refund right is not replaced by expiring credits without consent. Provider outages and DDoS attacks require separate assessment of undelivered-service settlement and damages liability. No undisclosed uptime percentage or uninterrupted 24-hour availability is promised.
 

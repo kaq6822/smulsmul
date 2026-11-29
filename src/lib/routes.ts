@@ -35,7 +35,7 @@ export async function legalPaths(lang: Lang, type: LegalType) {
 
 /** 실제 문서만 탐색에 표시하고 다른 앱에 빈 링크를 만들지 않는다. */
 export async function legalDocuments(app: string, lang: Lang) {
-  const order: LegalType[] = ['privacy', 'terms', 'billing', 'operations'];
+  const order: LegalType[] = ['privacy', 'terms', 'ai', 'billing', 'operations'];
   return (
     await getCollection('legal', (e) => e.id.startsWith(`${app}/`) && e.id.endsWith(`.${lang}`))
   ).sort((a, b) => order.indexOf(a.data.type) - order.indexOf(b.data.type));

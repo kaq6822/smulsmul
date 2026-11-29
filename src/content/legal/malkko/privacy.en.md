@@ -1,13 +1,12 @@
 ---
 title: Privacy Policy
 type: privacy
-status: draft
-lastUpdated: 2026-10-15
+status: published
+effectiveDate: 2026-11-26
+lastUpdated: 2026-11-26
 ---
 
 **smulsmul**, represented by Beomjun Kang, Business Registration No. 815-31-01725 (“Operator”), explains how **Malkko** handles personal data. The privacy contact is **Beomjun Kang / smulsmul2020@gmail.com**.
-
-This is a **pre-launch draft** based on current features and the planned launch architecture. The launch version will use a business AI API. Its provider, processing agreement, international transfers, and retention and deletion procedures must be finalised before an effective date is set. The current development AI connection is not being represented as the launch arrangement.
 
 ## 1. Scope and principles
 
@@ -24,7 +23,7 @@ Accounts are currently created by an administrator for invited users. Email addr
 | Learning input | Assessment answers, practice attempts and revisions, coaching and free-conversation text, saved words and context | Delivering requested assessments, exercises, feedback, conversations, and reviews |
 | Learning results | AI responses and summaries, estimated level, learning type, scores and error categories, plans and progress, memory cards and review times, streaks, learning events, related conversation identifiers | Personalised learning and continuity, as necessary for the service contract |
 | Support | Sender email, account identifiers, messages and attachments supplied by the user, handling records | Responding to requests, verifying ownership, and resolving disputes, on the relevant request or legal ground |
-| Connection and operations | Request times, errors and processing status, and technical connection data such as IP addresses | Communication, troubleshooting, and security. Final hosting and log settings must establish the exact fields and retention before this policy takes effect |
+| Connection and operations | Request times, errors and processing status, and technical connection data such as IP addresses | Communication, troubleshooting, and security |
 
 Passwords are processed for authentication; the account database stores hashes and salts rather than the original passwords. This does not mean that all stored data is encrypted.
 
@@ -42,17 +41,19 @@ The current app does not include advertising, behavioural analytics, or third-pa
 
 **The current leaderboard shows active learners' display names, estimated levels, learning types, overall assessment scores, progress, completed-unit counts, streaks, and ranks to other signed-in users.** It does not provide those users with individual answers, passwords, or full conversations.
 
-There is currently no separate participation switch. Use a nickname rather than your real name and contact us about visibility requests. **Before public launch, we must establish a lawful ground and participation and refusal process, or stop this sharing, then reflect the outcome in the final policy and interface.** Posting this draft does not obtain consent to disclosure.
+There is currently no separate participation switch. Use a nickname rather than your real name and contact us about visibility requests.
 
 ## 5. AI, processors, and international transfers
 
 Malkko sends your learning text, relevant prior conversation, assessment summaries, and related learning context to external AI services to generate exercises and responses. Keeping the main learning database on an Operator-managed server **does not mean that all processing happens on your device or within Korea**.
 
-The launch version is planned to use a **business AI API**. The provider, product, and processing locations are not final. We therefore do not assert a particular recipient, country, retention period, or promise that an AI provider never uses data for model training. Any fallback provider must undergo the same review and disclosure.
+Malkko may use AI services from **OpenAI**, **Anthropic (Claude)**, or both. Providers may differ by feature or be used as fallbacks during outages. If we access Claude through an intermediary platform, we will verify which entities receive the data and what each does with it.
+
+Before sending personal data, we will disclose the details below for each active or fallback provider. If a recipient is added or international transfer terms change, we will notify users in advance. Where consent is the basis for the transfer, we will obtain consent again for the revised terms.
 
 Before providing the production AI features, we will verify the actual contract and settings, publish the following specific details, and complete the required notices and consent:
 
-| Required detail | Information to finalise |
+| Required detail | Provider-specific disclosures |
 |---|---|
 | Processor and work | Contracting legal entity and contact, inference, hosting and log processing, and subprocessors |
 | Data | Exact personal data and learning context transferred |
@@ -60,26 +61,26 @@ Before providing the production AI features, we will verify the actual contract 
 | Purposes and periods | Feedback generation, retention of inputs, outputs and safety logs, deletion and training settings |
 | Grounds and rights | Applicable transfer ground, refusal procedure and effects on service availability |
 
-Until those details are final, this document **must not be used as a completed international-transfer notice or consent mechanism**. If you do not want further AI transfers, stop submitting learning text and request suspension or deletion. AI learning features may be unavailable without these transfers; this does not prevent you from exercising rights over existing data.
+If you do not want further AI transfers, stop submitting learning text and request suspension or deletion. AI learning features may be unavailable without these transfers; this does not prevent you from exercising rights over existing data.
 
 We do not sell personal data. Disclosures beyond the leaderboard and properly disclosed processing and transfers require a lawful basis or separate consent where required. A broad reference to service improvement does not authorise unlimited use of learning conversations for advertising or separate model training.
 
 ## 6. Retention and deletion
 
-The following are **proposed launch retention rules**. The preparation build does not implement automated deletion for every category. Operational procedures and actual deletion must be verified before these rules take effect.
+We retain personal data for as long as necessary for its processing purpose and separately retain records subject to statutory duties.
 
-| Data | Proposed rule |
+| Data | Retention rule |
 |---|---|
 | Account and learning records | While necessary for the account and learning service; delete without delay after withdrawal, a valid deletion request, or fulfilment of the purpose, except specific legally retained records |
-| Authentication sessions | Server-side login validity is 12 hours. Expiry, logout, or password reset invalidates access. A periodic cleanup procedure for expired records must be finalised before launch |
-| Rate-limit records | Valid through at most the next window after the relevant request window. Requests clean up expired records; periodic cleanup must also be added before launch |
-| Separate security and error logs | A proposed maximum of 90 days from creation, using only necessary fields. Any separate incident preservation must identify its basis, scope, and duration |
-| General support | A proposed maximum of one year after closure, unless a specific statutory complaint or dispute retention period applies |
-| Backups | A proposed rotation maximum of 30 days, with verified isolation, access control and expiry, and deletion requests reapplied after restoration |
+| Authentication sessions | Server-side login validity is 12 hours. Expiry, logout, or password reset invalidates access. |
+| Rate-limit records | Valid through at most the next window after the relevant request window. Requests clean up expired records |
+| Separate security and error logs | A maximum of 90 days from creation, using only necessary fields. Any separate incident preservation must identify its basis, scope, and duration |
+| General support | A maximum of one year after closure, unless a specific statutory complaint or dispute retention period applies |
+| Backups | A rotation maximum of 30 days, with verified isolation, access control and expiry, and deletion requests reapplied after restoration |
 
 Account **deactivation is not deletion**. Removing the app or signing out does not erase server-side learning records.
 
-Records subject to separate statutory retention, such as applicable personal-data system access logs, must be identified by legal ground, fields, and duration. The proposed 90-day rule for ordinary security and error logs does not shorten a longer legal retention period.
+Records subject to separate statutory retention, such as applicable personal-data system access logs, must be identified by legal ground, fields, and duration. The 90-day rule for ordinary security and error logs does not shorten a longer legal retention period.
 
 If future sales create applicable statutory retention duties, transaction records are kept separately: contract and withdrawal records and payment and supply records for five years, consumer complaint and dispute records for three years, and advertising records for six months. This does not justify retaining all learning conversations for the same periods.
 
@@ -110,7 +111,7 @@ We investigate service outages separately from personal data breaches. If a brea
 
 ## 10. Age
 
-The initial launch is intended for **adults aged 19 or older**. This is not a claim that public registration or age verification is already implemented. A suitable account-issuance check must be established. If we discover data from a child under 14 processed without the required legal procedure, we restrict access and take necessary deletion and protective measures.
+Malkko is available to **adults aged 19 or older**. Age eligibility is checked when an account is issued. If we discover data from a child under 14 processed without the required legal procedure, we restrict access and take necessary deletion and protective measures.
 
 ## 11. Changes
 
