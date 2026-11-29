@@ -50,7 +50,7 @@ The leaderboard shows the **nickname** chosen at sign-up, never the name or emai
 
 Malkko sends your learning text, relevant prior conversation, assessment summaries, and related learning context to external AI services to generate exercises and responses. Keeping the main learning database on an Operator-managed server **does not mean that all processing happens on your device or within Korea**.
 
-AI processing for signed-up accounts uses only the **OpenAI** business API (requests are sent with OpenAI's response storage turned off). Only accounts the Operator designates (the Operator and invited acquaintances) may also use **Anthropic (Claude)** and **Google (Gemini, Antigravity)**; those users are told about these providers when their account is issued.
+Malkko uses the **OpenAI** business API for AI processing (requests are sent with OpenAI's response storage turned off).
 
 Before sending personal data, we will disclose the details below for each active or fallback provider. If a recipient is added or international transfer terms change, we will notify users in advance. Where consent is the basis for the transfer, we will obtain consent again for the revised terms.
 
@@ -64,8 +64,7 @@ Before providing the production AI features, we will verify the actual contract 
 | Purposes and periods | Feedback generation, retention of inputs, outputs and safety logs, deletion and training settings |
 | Grounds and rights | Applicable transfer ground, refusal procedure and effects on service availability |
 
-At sign-up we ask for consent to the **international transfer of personal data for AI processing** separately from consent to collection and use. Accounts the Operator creates by invitation receive the same notice when the account is issued.
-
+At sign-up we ask for consent to the **international transfer of personal data for AI processing** separately from consent to collection and use.
 If you do not want further AI transfers, stop submitting learning text and request suspension or deletion. AI learning features may be unavailable without these transfers; this does not prevent you from exercising rights over existing data.
 
 ### Sign-in, payment, and network providers

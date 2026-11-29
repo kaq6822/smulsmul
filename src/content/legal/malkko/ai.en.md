@@ -12,7 +12,7 @@ Malkko uses **generative AI** for English assessment prompts and proficiency est
 
 Depending on the feature, Malkko sends your sentences, relevant previous messages, assessment summaries, or related learning records to an external AI service to generate a response. Use fictional names and situations in your practice. Avoid entering real names, contact details, passwords, health or financial information, other people’s personal data, or confidential work information.
 
-Signed-up accounts use only the **OpenAI** business API. Accounts the Operator designates (the Operator and invited acquaintances) may also use **Anthropic (Claude)** and **Google (Gemini)**. Before any transfer of personal data, the Privacy Policy will identify the actual recipients and service channels, transfer countries, data sent, retention periods, deletion terms, and use for model training. The app will explain any sharing of personal data with an external AI provider and request explicit permission before sharing. Declining or withdrawing permission limits access to features that require the transfer. You can request withdrawal of permission or deletion of learning records through Support.
+Malkko uses the **OpenAI** business API. Before any transfer of personal data, the Privacy Policy will identify the actual recipients and service channels, transfer countries, data sent, retention periods, deletion terms, and use for model training. The app will explain any sharing of personal data with an external AI provider and request explicit permission before sharing. Declining or withdrawing permission limits access to features that require the transfer. You can request withdrawal of permission or deletion of learning records through Support.
 
 ## How to use the results
 
