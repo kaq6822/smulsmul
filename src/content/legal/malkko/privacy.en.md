@@ -2,8 +2,8 @@
 title: Privacy Policy
 type: privacy
 status: published
-effectiveDate: 2026-11-26
-lastUpdated: 2026-11-26
+effectiveDate: 2026-11-29
+lastUpdated: 2026-11-29
 ---
 
 **smulsmul**, represented by Beomjun Kang, Business Registration No. 815-31-01725 (“Operator”), explains how **Malkko** handles personal data. The privacy contact is **Beomjun Kang / smulsmul2020@gmail.com**.
@@ -12,13 +12,15 @@ lastUpdated: 2026-11-26
 
 This policy covers Malkko accounts, English learning, support, and this introduction and policy website. We process the minimum information necessary for the service. Reading this policy or visiting a page is not consent. Where consent is required, we provide the relevant notice and obtain it separately.
 
-Accounts are currently created by an administrator for invited users. Email addresses, telephone numbers, and national identification numbers are not account registration fields. Sending a support email does disclose your address and message.
+Accounts are created by **signing up with a Google or Apple account**. We never receive your Google or Apple password and do not ask for national identification or telephone numbers. Sending a support email discloses your address and message.
 
 ## 2. Data, purposes, and grounds
 
 | Category | Data | Purpose and grounds |
 |---|---|---|
-| Account | Internal user ID, login username, display name, password hash and salt, role, account status, creation and update times | Account creation, authentication, and administration necessary to enter into and perform the service contract |
+| Account | Internal user ID, internal account name, nickname (display name), role and access tier, account status, accepted terms version and time, creation and update times. For administration and test accounts created by the Operator: login username and password hash and salt | Account creation, authentication, and administration necessary to enter into and perform the service contract; consent records |
+| Social sign-in | The account identifier (sub) provided by Google or Apple, the verified email address of a Google account, and a token used to revoke Sign in with Apple | Sign-in and account identification; revoking Sign in with Apple on account deletion. Name and email are not requested from Apple |
+| Subscription | Store, product ID, purchase token or transaction ID, subscription status, expiry and auto-renewal state, verification time | Verifying subscriptions and providing premium features. **Card numbers and other payment details are handled by Google and Apple; we do not receive them** |
 | Authentication and abuse prevention | Session token hash, creation, expiry and last-use times, last login, failed attempts and lock status, request counts and time windows | Contract performance and service security. Any separate legitimate-interest ground requires an assessment of necessity, proportionality, and individual rights |
 | Learning input | Assessment answers, practice attempts and revisions, coaching and free-conversation text, saved words and context | Delivering requested assessments, exercises, feedback, conversations, and reviews |
 | Learning results | AI responses and summaries, estimated level, learning type, scores and error categories, plans and progress, memory cards and review times, streaks, learning events, related conversation identifiers | Personalised learning and continuity, as necessary for the service contract |
@@ -31,7 +33,7 @@ Learning assessments may be generated automatically. They are not official decis
 
 ## 3. Collection and information to avoid
 
-Information is obtained through account requests to the administrator, login, learning input, records generated during service use, and support emails.
+Information is obtained through Google or Apple authentication and the sign-up form, login, learning input, app-store subscriptions, records generated during service use, and support emails.
 
 Use fictional names and situations for practice. Do not enter identification numbers, passwords, health or financial information, other people's personal data, or workplace secrets. Personal information included in your text may become part of learning records and AI processing.
 
@@ -41,7 +43,7 @@ The current app does not include advertising, behavioural analytics, or third-pa
 
 **The current leaderboard shows active learners' display names, estimated levels, learning types, overall assessment scores, progress, completed-unit counts, streaks, and ranks to other signed-in users.** It does not provide those users with individual answers, passwords, or full conversations.
 
-There is currently no separate participation switch. Use a nickname rather than your real name and contact us about visibility requests.
+The leaderboard shows the **nickname** chosen at sign-up, never the name or email of the Google or Apple account. There is currently no separate participation switch. Use a nickname rather than your real name and contact us about visibility requests.
 
 ## 5. AI, processors, and international transfers
 
@@ -63,6 +65,16 @@ Before providing the production AI features, we will verify the actual contract 
 
 If you do not want further AI transfers, stop submitting learning text and request suspension or deletion. AI learning features may be unavailable without these transfers; this does not prevent you from exercising rights over existing data.
 
+### Sign-in, payment, and network providers
+
+| Recipient | Processing | Notes |
+|---|---|---|
+| Google LLC (United States) | Google sign-in, Google Play payments and subscriptions | When you choose Google sign-in or payment. Our server queries Google for subscription status |
+| Apple Inc. (United States) | Sign in with Apple, App Store payments and subscriptions | When you choose Apple sign-in or payment. On account deletion we ask Apple to revoke the sign-in link |
+| Cloudflare, Inc. (United States) | Relaying traffic between the apps and our server (Cloudflare Tunnel) and handling TLS connections | Processes transmitted request content and connection data such as IP addresses in transit |
+
+Google and Apple process sign-in and payment data under their own privacy policies.
+
 We do not sell personal data. Disclosures beyond the leaderboard and properly disclosed processing and transfers require a lawful basis or separate consent where required. A broad reference to service improvement does not authorise unlimited use of learning conversations for advertising or separate model training.
 
 ## 6. Retention and deletion
@@ -71,7 +83,8 @@ We retain personal data for as long as necessary for its processing purpose and 
 
 | Data | Retention rule |
 |---|---|
-| Account and learning records | While necessary for the account and learning service; delete without delay after withdrawal, a valid deletion request, or fulfilment of the purpose, except specific legally retained records |
+| Account and learning records | While necessary for the account and learning service. Deleting the account in the app removes them immediately; other withdrawal or deletion requests, or fulfilment of the purpose, lead to deletion without delay, except specific legally retained records |
+| Social sign-in and subscription data | Deleted with the account. Payment and refund transaction records are kept by Google or Apple, which process the payments, under their own rules |
 | Authentication sessions | Server-side login validity is 12 hours. Expiry, logout, or password reset invalidates access. |
 | Rate-limit records | Valid through at most the next window after the relevant request window. Requests clean up expired records |
 | Separate security and error logs | A maximum of 90 days from creation, using only necessary fields. Any separate incident preservation must identify its basis, scope, and duration |
@@ -89,7 +102,7 @@ Unneeded electronic files are deleted in a manner intended to prevent recovery; 
 ## 7. Cookies, device storage, and this website
 
 - The web app uses the **gyeol_session** session cookie for login. The server enforces a maximum validity of 12 hours after issue. Blocking or deleting it may prevent login.
-- Mobile apps store the login session in app storage. Devices may also retain a server address, sound and haptic preferences, an in-progress assessment identifier, and some recent coaching messages. Logout includes cleanup of that coaching cache; it does not erase all server records.
+- Mobile apps store the login session in app storage. Devices may also retain sound and haptic preferences, an in-progress assessment identifier, and some recent coaching messages. Google and Apple sign-in state is managed by those companies' on-device sign-in features. Logout includes cleanup of that coaching cache; it does not erase all server records.
 - This website stores your language choice in browser storage as **smulsmul-lang**, potentially until you clear site data. That item does not contain learning conversations.
 - The introduction and policy pages use GitHub Pages. GitHub may process technical connection data such as an IP address. Malkko account and learning databases are not published on this static website. See the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
@@ -101,7 +114,7 @@ You or an authorised representative may request access, correction, deletion, re
 
 Email **smulsmul2020@gmail.com** with the subject “Malkko privacy request,” your username, and the type of request. Do not send passwords, session cookies, or a full identification document. We use proportionate ownership or authority checks and provide the result, or any lawful limitation and objection procedure, within the applicable deadline.
 
-The app currently has no dedicated account-deletion or export screen. Requests are handled through the Operator's contact process under applicable law; we do not represent automatic deletion or instant download as existing features.
+You can delete your account and learning records immediately in the app under **Me → Delete account**. There is no export screen; access and copy requests are handled through the email above under applicable law. Deleting the account does not cancel an app-store subscription, so cancel it in the store first.
 
 ## 9. Security and incidents
 
@@ -111,7 +124,7 @@ We investigate service outages separately from personal data breaches. If a brea
 
 ## 10. Age
 
-Malkko is available to **adults aged 19 or older**. Age eligibility is checked when an account is issued. If we discover data from a child under 14 processed without the required legal procedure, we restrict access and take necessary deletion and protective measures.
+Malkko is available to **adults aged 19 or older**. Users confirm the age requirement on the sign-up screen. If we discover data from a child under 14 processed without the required legal procedure, we restrict access and take necessary deletion and protective measures.
 
 ## 11. Changes
 

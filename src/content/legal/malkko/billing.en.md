@@ -2,13 +2,26 @@
 title: Paid Service & Billing Terms
 type: billing
 status: published
-effectiveDate: 2026-11-26
-lastUpdated: 2026-11-26
+effectiveDate: 2026-11-29
+lastUpdated: 2026-11-29
 ---
 
 These terms apply to purchases of paid **Malkko** products from **smulsmul**, represented by Beomjun Kang, Business Registration No. 815-31-01725.
 
-**No paid products are currently available.** If offered, purchase conditions will be shown at checkout.
+## Product
+
+| Item | Details |
+|---|---|
+| Product | Malkko Premium |
+| Type | One-month auto-renewing subscription |
+| Sales channels | Google Play (Android), App Store (iOS). No web payments |
+| Price | The store price shown at purchase (tax included) |
+| Features | Unlimited personalised lessons, AI tutor conversations, free conversation with summaries, repeat assessments |
+| Free account | One level assessment, one personalised trial lesson |
+| Payment and renewal | Charged to the store account when the purchase is confirmed; renews on the same terms unless cancelled at least 24 hours before the current period ends |
+| Cancellation and refunds | Store subscription management (cancellation), the store refund process, or the contact below |
+
+Technical ceilings in the Terms of Service, such as 400 AI requests per account per day, and short-term request limits still apply during a subscription.
 
 ## 1. Before purchase
 
@@ -49,9 +62,9 @@ At a limit, the user is shown the reset time or an optional purchase route. No e
 
 Cancelling renewal **prevents the next charge**. It is distinct from immediate refund of the current period and does not replace statutory withdrawal or termination rights.
 
-Users may request renewal cancellation, termination, or refunds through the disclosed management route or **smulsmul2020@gmail.com**. Receipt time and the effect on the next charge must be confirmed. Improper extra charges caused by processing delay are corrected.
+Renewal can be cancelled in Google Play or App Store **subscription management**; the Malkko Premium screen in the app links there. Refunds can be requested through the store's refund process or **smulsmul2020@gmail.com**. Receipt time and the effect on the next charge must be confirmed. Improper extra charges caused by processing delay are corrected.
 
-Cancellation must not be unreasonably more difficult than subscribing. Account deletion requests must include a subscription-status check; uninstalling the app is not represented as cancelling a subscription.
+Cancellation must not be unreasonably more difficult than subscribing. **Uninstalling the app or deleting the account does not cancel a subscription**; the app says so before account deletion.
 
 ## 6. Statutory withdrawal and non-performance
 
@@ -83,9 +96,9 @@ A planned closure normally receives 30 days' notice. Sales and renewals extendin
 
 ## 10. App-market purchases
 
-If app-market payments are introduced, the purchase interface will explain that channel's subscription management, cancellation, and refund procedures. The respective roles of the market and Operator will be stated and verification supported. Market policies do not create a blanket exemption from mandatory Korean consumer protections.
+Malkko Premium is sold only through Google Play and App Store in-app purchases. Each store handles payment approval, charging, renewal, and store refunds; the Operator queries the store for subscription status to provide the features. The purchase screen and these terms explain subscription management, cancellation, and refund requests, and the Operator supports any verification needed. Market policies do not create a blanket exemption from mandatory Korean consumer protections.
 
-This document does not imply that web, Apple, or Google payments are currently supported.
+A subscription paid with the same store account can be relinked with "Restore purchases" in the app. A subscription already linked to another Malkko account is not moved to a different account.
 
 ## 11. Records, support, and disputes
 

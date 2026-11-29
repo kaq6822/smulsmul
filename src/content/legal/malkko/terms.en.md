@@ -2,13 +2,13 @@
 title: Terms of Service
 type: terms
 status: published
-effectiveDate: 2026-11-26
-lastUpdated: 2026-11-26
+effectiveDate: 2026-11-29
+lastUpdated: 2026-11-29
 ---
 
 These terms govern **Malkko**, provided by **smulsmul**, represented by Beomjun Kang, Business Registration No. 815-31-01725 (“Operator”). Contact: **smulsmul2020@gmail.com**.
 
-Malkko is available by invitation. Public registration and paid checkout are unavailable.
+Anyone can sign up for Malkko with a Google or Apple account. A free account includes one level assessment and one trial lesson; other learning features are available with **Malkko Premium**, a subscription purchased through the app stores.
 
 ## 1. Service and related documents
 
@@ -18,13 +18,13 @@ The Privacy Policy governs personal data. If paid products are introduced, the P
 
 ## 2. Agreement and eligibility
 
-An agreement is formed after the user receives the terms and required notices, accepts them, and the Operator approves account access. Merely visiting a page is not acceptance.
+An agreement is formed when the user authenticates with a Google or Apple account, chooses a nickname on the sign-up screen, and completes sign-up by accepting the required items (being 19 or older, these terms, and the collection and use of personal data including its international transfer for AI processing). The Operator records the accepted terms version and time. Visiting a page or authenticating with a social account alone does not form an agreement.
 
-Malkko is available to adults aged 19 or older. Accounts are currently administrator-created. An appropriate account-issuance process must check eligibility and intent to use the service. Users requiring special legal consent or protection will not be recruited without the required process.
+Malkko is available to **adults aged 19 or older**. Users confirm the age requirement at sign-up. Users requiring special legal consent or protection will not be recruited without the required process. The same requirement applies to accounts the Operator creates for administration.
 
 ## 3. Accounts
 
-Keep passwords secure and do not share, transfer, rent, or lend accounts. Notify the Operator promptly of suspected unauthorised access and request appropriate action, such as a password reset.
+Keep the Google or Apple account and the device you sign in with secure, and do not share, transfer, rent, or lend your Malkko account. Notify the Operator promptly of suspected unauthorised access. The Operator never receives your Google or Apple password.
 
 The Operator may create accounts, adjust roles, reset passwords, or deactivate accounts as necessary for administration and security. Restrictions follow section 7. Administrative powers do not permit arbitrary removal of remaining paid entitlements.
 
@@ -57,7 +57,9 @@ Do not:
 
 Report security issues without exploiting them or accessing other users' data. Legitimate bug reporting and consumer rights requests are not prohibited conduct.
 
-## 7. Usage and restrictions
+## 7. Free plan, usage, and restrictions
+
+A free account includes **one level assessment** and **one personalised trial lesson** (one practice exercise with feedback on its answers). An assessment or trial exercise in progress can always be finished. Further assessments, later lessons, AI tutor conversations, and free conversation require an active Malkko Premium subscription or access granted separately by the Operator. Changes to the free plan are announced in advance under section 12.
 
 Malkko applies a technical ceiling of **400 AI requests per account per day**, plus short-term limits by feature. The daily window resets at **9:00 a.m. Korea Standard Time**. A visible message does not always correspond to one AI processing request. Counting occurs at request time, so some failures and retries may count. This is not a paid allowance or billing rule.
 
@@ -71,15 +73,17 @@ Maintenance, security work, and external AI or network problems can require chan
 
 Following an attack such as DDoS, the Operator works to protect and restore the service, assess impact, and meet applicable reporting and notification duties. An external attack is not an automatic liability exemption. Fault, settlement for undelivered paid service, and statutory remedies are assessed separately. See the Service Operations & Outage Policy.
 
-## 9. Paid services
+## 9. Paid service (Malkko Premium)
 
-Subscriptions and automatic charging are not currently offered. Before introducing paid products, the Operator will disclose prices, tax, duration, renewal, allowances, counting and reset rules, cancellation, withdrawal, refunds, and outage settlement, and obtain required explicit consent.
+Malkko Premium is a **one-month auto-renewing subscription** sold through Google Play or the App Store. The price and payment terms are shown in the app and store purchase screens before purchase; payment, renewal, cancellation, and refund requests follow the store's policies and subscription management. The Paid Service & Billing Terms set out the details.
 
-Free account use does not automatically authorise a paid conversion or charge. Available web or app-market payment methods will be described in the actual purchase interface.
+Free account use does not automatically authorise a paid conversion or charge. Web payments are not offered.
 
 ## 10. Withdrawal and closure
 
-You may request contract termination and account deletion by email. There is currently no dedicated deletion screen. After proportionate ownership checks, the Operator handles the request under the Privacy Policy. If subscriptions are introduced, account deletion and subscription cancellation status will be explained separately.
+You may end the agreement and delete your account at any time in the app under **Me → Delete account**. Deletion immediately removes the account and learning records and cannot be undone. If you cannot use the app, you may request deletion by email.
+
+**Deleting your account does not cancel an app-store subscription.** Cancel it in Google Play or App Store subscription management; the app reminds you before deletion.
 
 A planned full closure will normally be announced **at least 30 days in advance**, including the date, reason, data request process, and settlement of remaining paid service, with individual notice through available contact channels. For an unavoidable urgent closure, known reasons and follow-up measures will be provided promptly.
 
