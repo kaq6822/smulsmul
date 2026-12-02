@@ -2,29 +2,30 @@
 title: Service Operations & Outage Policy
 type: operations
 status: published
-effectiveDate: 2026-11-26
-lastUpdated: 2026-11-26
+effectiveDate: 2026-12-09
+lastUpdated: 2026-12-02
 ---
 
-This policy describes usage limits, maintenance, outages, attacks, and closure for **Malkko**, provided by **smulsmul**. The Privacy Policy and applicable law also govern privacy incidents. Paid-service provisions apply only after paid products and the relevant agreement are introduced.
+This policy describes usage limits, maintenance and server changes, outages, attacks, and closure for **Malkko**, provided by **smulsmul**. The Privacy Policy and applicable law also govern privacy incidents. Paid-service provisions apply to buyers of paid products such as Malkko Premium.
 
-## 1. Current availability
+## 1. Service environment
 
-- Administrators create invited accounts. Public registration and paid checkout are unavailable.
-- Current English learning is text-based and depends on external AI, networks, and the operating server.
-- No separate uptime SLA or uninterrupted availability commitment is being sold.
+- Anyone aged 14 or older can sign up with a Google or Apple account; a free scope and the Malkko Premium subscription are offered.
+- English learning is text-based and depends on external AI, network and cloud providers, and the operating server.
+- For quality, security, and cost efficiency, the Operator may change the server and hosting environment, AI models and providers, and where data is stored. Changes to processors or international transfers follow the Privacy Policy.
+- No separate uptime SLA or uninterrupted availability commitment is sold.
 
 ## 2. Usage limits
 
-Malkko applies a common limit of **400 AI requests per account per day**, resetting at **9:00 a.m. Korea Standard Time**, alongside short-term limits by feature. Request counts can differ from delivered results and include some failures and retries.
+Malkko applies a common limit set by the Operator, currently **400 AI requests per account per day**, resetting at **9:00 a.m. Korea Standard Time**, alongside short-term limits by feature. Request counts can differ from delivered results and include some failures and retries.
 
-You may need to retry later after a limit or during a processing queue. Automated attempts to evade limits are prohibited. Before any paid service begins, technical safeguards, paid counting, deduction, restoration, and limit behaviour must be separately disclosed.
+You may need to retry later after a limit or during a processing queue. Automated attempts to evade limits are prohibited. This limit protects the service and is not a paid allowance.
 
-Changes reducing total provision require advance notice. Existing paid periods and allowances must be fulfilled or addressed through reasonable alternatives or refunds.
+The Operator may adjust the limit and feature limits to protect the service and manage costs. Changes reducing total provision are announced in advance under section 4 of the Terms of Service, and core features of paid periods already purchased are fulfilled or addressed through reasonable alternatives or refunds.
 
-## 3. Maintenance and emergency restrictions
+## 3. Maintenance, server changes, and emergency restrictions
 
-Major planned maintenance is normally announced **at least 24 hours in advance**, including expected start and end times and affected features. The scope and timing should minimise disruption.
+Major planned work such as server or database migration, a change of hosting or AI provider, or security updates is normally announced in advance in the app or on the website, with expected start and end times and affected features. Scope and timing are chosen to minimise disruption, and data migrations keep the same level of protection.
 
 Urgent threats such as exploitation, account compromise, DDoS, or overload may require restrictions before notice. Restrictions must be proportionate in scope and duration. Confirmed reasons, impact, progress, and user actions are communicated without delay.
 
@@ -34,7 +35,7 @@ A maintenance notice does not authorise indefinite interruption or remove settle
 
 Email **smulsmul2020@gmail.com** with:
 
-- Your username and the incident time and time zone.
+- The sign-in method you used (Google/Apple), your nickname, and the incident time and time zone.
 - App or browser and device type, affected feature, and error shown.
 - Whether the issue continues and, if useful, a screenshot with personal data removed.
 
@@ -58,7 +59,7 @@ Where an attack causes interruption or loss of functionality for **two hours or 
 
 Notices include known timing, causes and harm, response progress, protective user actions, remedies, and contact details. If causes are unknown, confirmed facts are notified first and updated when more is established.
 
-Accounts currently have no registered email or telephone field. We notify users individually as required by law. Website substitution is used only where legally permitted, such as a justified inability to identify contact information, and for the required period. A generic public notice does not replace every individual notification.
+We hold no contact details for Apple accounts; Google accounts have the email provided at sign-in. We notify users individually through an available method as required by law. Website substitution is used only where legally permitted, such as a justified inability to identify contact information, and for the required period. A generic public notice does not replace every individual notification.
 
 Separate personal-data breach notification and reporting duties are also assessed and met. This policy and internal targets do not extend statutory deadlines.
 
@@ -92,5 +93,7 @@ Automatic export is not currently implemented. Before closure, the Operator must
 
 - Operator: **smulsmul / Beomjun Kang / Business Registration No. 815-31-01725**
 - Outage, security, account, and settlement contact: **smulsmul2020@gmail.com**
+
+**Changes effective 9 December 2026:** reflects public sign-up and paid subscriptions, and revises the rules on server and provider changes (sections 1 and 3) and usage-limit adjustments (section 2).
 
 Policy changes state their content and application date. Material adverse changes follow the advance-notice procedure in the Terms of Service. Posting a document does not replace required consent, reporting, or notification.

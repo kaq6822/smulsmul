@@ -39,6 +39,6 @@ Malkko uses **generative AI** to create assessment prompts, English corrections,
 
 Your learning text and relevant conversation context are sent to **external AI services** to generate feedback. Avoid entering real names, contact details, health information, workplace secrets, or other information unnecessary for practice. See the Generative AI Notice and Privacy Policy below for details.
 
-A free account includes one level assessment and one personalised trial lesson. Daily personalised lessons, the AI tutor, and free conversation come with **Malkko Premium**, an auto-renewing app-store subscription; the price is shown at purchase. Malkko is for adults aged 19 or older.
+A free account includes one level assessment and one personalised trial lesson. Daily personalised lessons, the AI tutor, and free conversation come with **Malkko Premium**, an auto-renewing app-store subscription; the price is shown at purchase. Malkko is for users aged 14 or older.
 
 See **Support** below for account deletion and service enquiries.

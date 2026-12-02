@@ -4,7 +4,7 @@ lastUpdated: 2026-12-02
 
 ## Sign-up and access
 
-Sign up in the app with a Google or Apple account (ages 19 and older). A free account includes one level assessment and one trial lesson; a Malkko Premium subscription unlocks all learning features. Contact us at the address below with any questions.
+Sign up in the app with a Google or Apple account (ages 14 and older; users under 19 need a guardian's consent to subscribe). A free account includes one level assessment and one trial lesson; a Malkko Premium subscription unlocks all learning features. Contact us at the address below with any questions.
 
 **smulsmul2020@gmail.com**
 
