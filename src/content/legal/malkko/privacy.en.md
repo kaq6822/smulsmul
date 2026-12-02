@@ -2,8 +2,8 @@
 title: Privacy Policy
 type: privacy
 status: published
-effectiveDate: 2026-11-29
-lastUpdated: 2026-11-29
+effectiveDate: 2026-12-09
+lastUpdated: 2026-12-02
 ---
 
 **smulsmul**, represented by Beomjun Kang, Business Registration No. 815-31-01725 (“Operator”), explains how **Malkko** handles personal data. The privacy contact is **Beomjun Kang / smulsmul2020@gmail.com**.
@@ -16,68 +16,74 @@ Accounts are created by **signing up with a Google or Apple account**. We never 
 
 ## 2. Data, purposes, and grounds
 
+Required items are processed to enter into and perform the service contract (Personal Information Protection Act, Article 15(1)(4)) or on the consent given at sign-up; optional items are processed on your consent when you enter them.
+
 | Category | Data | Purpose and grounds |
 |---|---|---|
 | Account | Internal user ID, internal account name, nickname (display name), role and access tier, account status, accepted terms version and time, creation and update times. For administration and test accounts created by the Operator: login username and password hash and salt | Account creation, authentication, and administration necessary to enter into and perform the service contract; consent records |
 | Social sign-in | The account identifier (sub) provided by Google or Apple, the verified email address of a Google account, and a token used to revoke Sign in with Apple | Sign-in and account identification; revoking Sign in with Apple on account deletion. Name and email are not requested from Apple |
 | Subscription | Store, product ID, purchase token or transaction ID, subscription status, expiry and auto-renewal state, verification time | Verifying subscriptions and providing premium features. **Card numbers and other payment details are handled by Google and Apple; we do not receive them** |
 | Authentication and abuse prevention | Session token hash, creation, expiry and last-use times, last login, failed attempts and lock status, request counts and time windows | Contract performance and service security. Any separate legitimate-interest ground requires an assessment of necessity, proportionality, and individual rights |
-| Learning input | Assessment answers, practice attempts and revisions, coaching and free-conversation text, saved words and context | Delivering requested assessments, exercises, feedback, conversations, and reviews |
+| Learning input | Assessment answers, practice attempts and revisions, coaching and free-conversation text, saved words and context, vocabulary study results | Delivering requested assessments, exercises, feedback, conversations, and reviews. For regular accounts, input is automatically checked for harmful content before it is sent to AI (section 5) |
 | Learning results | AI responses and summaries, estimated level, learning type, scores and error categories, plans and progress, memory cards and review times, streaks, learning events, related conversation identifiers | Personalised learning and continuity, as necessary for the service contract |
+| Learning profile (optional) | Learning goal, age band, occupation group, how you found Malkko, and English test results you report (test, grade or score band, month taken) | Personalised learning, service improvement and usage statistics. **Every feature works without it**; edit or clear it any time under Me → Learning profile. Processed only when you choose an answer on screen |
+| Usage and acquisition data | App opens, views of the premium screen and what led to them, subscription purchase start, completion, cancellation, failure and restore attempts with their times, sign-up platform (Android, iOS, web), and campaign values in the address of your first web visit (utm_source, utm_medium, utm_campaign) | Running and improving the service, statistics on use, return visits and purchases, investigating payment errors. Recorded only on our own server and not shared with advertisers or other third parties |
+| Reasons for leaving (optional) | The reasons you choose on the account deletion screen | Service improvement. Never linked to the account; kept only in the anonymous statistics in section 6 |
 | AI reply reports | The reported AI reply, feature, reason and note, report and handling times | Reviewing and improving inappropriate or wrong AI output. Deleted with the account |
 | Support | Sender email, account identifiers, messages and attachments supplied by the user, handling records | Responding to requests, verifying ownership, and resolving disputes, on the relevant request or legal ground |
 | Connection and operations | Request times, errors and processing status, and technical connection data such as IP addresses | Communication, troubleshooting, and security |
 
 Passwords are processed for authentication; the account database stores hashes and salts rather than the original passwords. This does not mean that all stored data is encrypted.
 
-Learning assessments may be generated automatically. They are not official decisions about employment, admission, or qualifications. You may request an explanation, correction of inaccurate records, or a review through the contact below.
+Learning assessments may be generated automatically. They are not official decisions about employment, admission, or qualifications, and are not automated decisions that significantly affect your rights or obligations. You may request an explanation, correction of inaccurate records, or a review through the contact below.
 
 ## 3. Collection and information to avoid
 
-Information is obtained through Google or Apple authentication and the sign-up form, login, learning input, app-store subscriptions, records generated during service use, and support emails.
+Information is obtained through Google or Apple authentication and the sign-up form (including optional questions), login, learning input, the Me → Learning profile screen, app-store subscriptions, records generated during service use, optional answers on the account deletion screen, and support emails.
 
 Use fictional names and situations for practice. Do not enter identification numbers, passwords, health or financial information, other people's personal data, or workplace secrets. Personal information included in your text may become part of learning records and AI processing.
 
-The current app does not include advertising, behavioural analytics, or third-party crash analytics SDKs. Audio recording, microphone conversations, contacts, photos, and precise-location collection are not current features. Relevant notices, permissions, and consent procedures must precede any such additions.
+The current app does not include advertising, behavioural analytics, or third-party crash analytics SDKs, and we do not process behavioural data for targeted advertising. The usage data in section 2 is recorded only on servers we manage. Audio recording, microphone conversations, contacts, photos, and precise-location collection are not current features. Relevant notices, permissions, and consent procedures must precede any such additions.
 
 ## 4. Leaderboard visibility
 
-**The current leaderboard shows active learners' display names, estimated levels, learning types, overall assessment scores, progress, completed-unit counts, streaks, and ranks to other signed-in users.** It does not provide those users with individual answers, passwords, or full conversations.
+**The leaderboard shows active learners' nicknames, estimated levels, learning types, overall scores, progress, completed-unit counts, streaks, and ranks to other signed-in users.** It does not show individual answers or full conversations, nor the name or email of the Google or Apple account. Use a nickname rather than your real name and contact us about visibility requests.
 
-The leaderboard shows the **nickname** chosen at sign-up, never the name or email of the Google or Apple account. There is currently no separate participation switch. Use a nickname rather than your real name and contact us about visibility requests.
+## 5. AI processing, processors, and international transfers
 
-## 5. AI, processors, and international transfers
+Malkko's learning data is stored on servers managed by the Operator, but some information is sent to AI companies abroad for AI features. **Not all processing happens on your device or within Korea.**
 
-Malkko sends your learning text, relevant prior conversation, assessment summaries, and related learning context to external AI services to generate exercises and responses. Keeping the main learning database on an Operator-managed server **does not mean that all processing happens on your device or within Korea**.
+### 5-1. International transfer for AI processing (separate consent at sign-up)
 
-Malkko uses the **OpenAI** business API for AI processing (requests are sent with OpenAI's response storage turned off).
+| Recipient (country) | Data transferred | When and how | Purpose | Retention |
+|---|---|---|---|---|
+| **OpenAI, L.L.C.** (United States) — all accounts | Learning input (assessment answers, practice answers, coaching and free-conversation text), relevant prior conversation, assessment summaries and related learning records, words you look up and their context | Each time you use an AI feature, over an encrypted network connection (TLS) | Generating AI exercises, feedback, conversations and summaries; automatic screening of learner input for harmful content (Moderation) | Requests are sent with response storage turned off. Under OpenAI's API policies, data may be kept for up to 30 days for abuse monitoring and, by default, is not used to train OpenAI's models |
+| **Anthropic, PBC** (United States), **Google LLC** (United States), and OpenAI above — only certain accounts designated by the Operator | As above | As above | Providing AI features to internal and trial accounts invited or designated by the Operator | Sent only after the user of that account has been told the providers and terms separately and has consented; retention follows each company's terms |
 
-Before sending personal data, we will disclose the details below for each active or fallback provider. If a recipient is added or international transfer terms change, we will notify users in advance. Where consent is the basis for the transfer, we will obtain consent again for the revised terms.
+To refuse the transfer, do not give consent on the sign-up or re-consent screen. Features that need AI (assessment, lessons, tutor, free conversation) are then unavailable, but your rights over existing data, such as access and deletion, are not limited. You may withdraw consent by deleting the account or by email.
 
-Before providing the production AI features, we will verify the actual contract and settings, publish the following specific details, and complete the required notices and consent:
+### 5-2. Processing on our behalf and storage (including abroad)
 
-| Required detail | Provider-specific disclosures |
-|---|---|
-| Processor and work | Contracting legal entity and contact, inference, hosting and log processing, and subprocessors |
-| Data | Exact personal data and learning context transferred |
-| Countries, timing, method | Actual destination countries, when requests are transmitted, and encrypted network transmission |
-| Purposes and periods | Feedback generation, retention of inputs, outputs and safety logs, deletion and training settings |
-| Grounds and rights | Applicable transfer ground, refusal procedure and effects on service availability |
+| Processor (country) | Work entrusted | Notes |
+|---|---|---|
+| **Cloudflare, Inc.** (United States and countries where Cloudflare data centres are located) | Relaying traffic between the apps and the server (Cloudflare Tunnel) and handling TLS connections. If the Operator moves the server to the cloud, service hosting and database and file storage (such as Cloudflare Workers and D1) | Transmitted over encrypted connections on each request. Where hosting or storage is entrusted, data is kept for the term of the agreement and destroyed on account deletion or when the engagement ends |
 
-At sign-up we ask for consent to the **international transfer of personal data for AI processing** separately from consent to collection and use.
-If you do not want further AI transfers, stop submitting learning text and request suspension or deletion. AI learning features may be unavailable without these transfers; this does not prevent you from exercising rights over existing data.
+This processing and storage is limited to what is needed to perform the service contract (Personal Information Protection Act, Article 28-8(1)(3)). Processors are contractually required not to process data beyond the entrusted purpose, to apply security measures, and to restrict sub-processing.
 
-### Sign-in, payment, and network providers
+### 5-3. Sign-in and payment providers
 
-| Recipient | Processing | Notes |
+| Company (country) | Processing | Notes |
 |---|---|---|
 | Google LLC (United States) | Google sign-in, Google Play payments and subscriptions | When you choose Google sign-in or payment. Our server queries Google for subscription status |
 | Apple Inc. (United States) | Sign in with Apple, App Store payments and subscriptions | When you choose Apple sign-in or payment. On account deletion we ask Apple to revoke the sign-in link |
-| Cloudflare, Inc. (United States) | Relaying traffic between the apps and our server (Cloudflare Tunnel) and handling TLS connections | Processes transmitted request content and connection data such as IP addresses in transit |
 
 Google and Apple process sign-in and payment data under their own privacy policies.
 
-We do not sell personal data. Disclosures beyond the leaderboard and properly disclosed processing and transfers require a lawful basis or separate consent where required. A broad reference to service improvement does not authorise unlimited use of learning conversations for advertising or separate model training.
+### 5-4. Changes and disclosure to third parties
+
+For service quality, stability, cost, or legal compliance, the Operator may change or add processors such as AI providers and hosting or storage companies. Such changes are reflected in this policy and announced before they take effect; if the recipient, country, or data of a consent-based international transfer changes, we ask for consent again.
+
+We do not sell personal data and do not disclose it to third parties except where the law provides a basis or you have consented separately. Anything we publish or share externally, such as statistical reports, is limited to aggregates of the anonymous statistics in section 6; we never provide individual-level records or figures for groups small enough to single someone out.
 
 ## 6. Retention and deletion
 
@@ -85,21 +91,46 @@ We retain personal data for as long as necessary for its processing purpose and 
 
 | Data | Retention rule |
 |---|---|
-| Account and learning records | While necessary for the account and learning service. Deleting the account in the app removes them immediately; other withdrawal or deletion requests, or fulfilment of the purpose, lead to deletion without delay, except specific legally retained records |
+| Account, learning records, learning profile, and usage data | While necessary for the account and learning service. Deleting the account in the app removes them immediately (except the anonymous statistics below); other withdrawal or deletion requests, or fulfilment of the purpose, lead to deletion without delay, except legally retained records |
+| Inactive accounts | Accounts not signed in to for one year or more (excluding those with a valid subscription) may be terminated and destroyed after at least 30 days' notice |
 | Social sign-in and subscription data | Deleted with the account. Payment and refund transaction records are kept by Google or Apple, which process the payments, under their own rules |
-| Authentication sessions | Server-side login validity is 12 hours. Expiry, logout, or password reset invalidates access. |
-| Rate-limit records | Valid through at most the next window after the relevant request window. Requests clean up expired records |
+| Authentication sessions | Server-side login validity is 12 hours; expiry or logout invalidates access |
+| Rate-limit records | Valid through at most the next window after the relevant request window; expired records are cleaned up on requests |
 | Separate security and error logs | A maximum of 90 days from creation, using only necessary fields. Any separate incident preservation must identify its basis, scope, and duration |
 | General support | A maximum of one year after closure, unless a specific statutory complaint or dispute retention period applies |
-| Backups | A rotation maximum of 30 days, with verified isolation, access control and expiry, and deletion requests reapplied after restoration |
+| Backups | A rotation maximum of 30 days; deletions are reapplied after restoration |
+| Pseudonymised data | The processing period in 6-2 below |
 
 Account **deactivation is not deletion**. Removing the app or signing out does not erase server-side learning records.
 
-Records subject to separate statutory retention, such as applicable personal-data system access logs, must be identified by legal ground, fields, and duration. The 90-day rule for ordinary security and error logs does not shorten a longer legal retention period.
+Records subject to statutory retention, such as e-commerce records, are kept separately (contract, withdrawal, payment and supply records for five years; consumer complaint and dispute records for three years; advertising records for six months). This does not justify retaining all learning conversations for the same periods.
 
-If future sales create applicable statutory retention duties, transaction records are kept separately: contract and withdrawal records and payment and supply records for five years, consumer complaint and dispute records for three years, and advertising records for six months. This does not justify retaining all learning conversations for the same periods.
+Unneeded electronic files are deleted in a manner intended to prevent recovery; paper is shredded or otherwise destroyed. Deleting our server copy does not guarantee immediate removal of copies held by external AI companies; their retention follows section 5.
 
-Unneeded electronic files are deleted in a manner intended to prevent recovery; paper is shredded or otherwise destroyed. External AI retention and deletion must be specified after the review in section 5. Deleting our server copy does not guarantee immediate removal of every external copy.
+### 6-1. Anonymous statistics kept after deletion
+
+When you delete your account, just before your personal data is erased we create **statistical information that cannot identify you** and keep it. It is built so that it cannot be linked back to the account or to you:
+
+- The account ID is replaced by a **new random value** generated for each deletion. No mapping to the account and no value derived from the account ID, email, or social sign-in identifier is kept, so signing up again does not reconnect it.
+- Your nickname, email, social sign-in data, purchase tokens, text you wrote (assessment and practice answers, free conversations, wrong words and sentences), AI-written memory cards and summaries about you, and report contents are **not kept**.
+- Only numbers, statuses, and app-defined codes remain: assessment level and scores, counts and scores of lessons, practice, vocabulary and conversations, your optional learning-profile answers and the test and grade of reported test results, sign-up platform and campaign values, whether you ever subscribed, types of usage events, chosen reasons for leaving, and how the account was deleted (by you, by the Operator, or by revoking Sign in with Apple).
+- Times are kept only as the **month you signed up** and **time elapsed since sign-up**, not exact dates.
+
+This information is used for service improvement, analysis of learning outcomes, usage statistics, and aggregate reports, and is kept while the service operates. External publication or sharing is limited to aggregates, and figures for small groups are not published. We do not attempt to re-identify anyone from it.
+
+### 6-2. Pseudonymised data
+
+Under Article 28-2 of the Personal Information Protection Act, the Operator may process pseudonymised data without the data subject's consent. When it does, the following applies.
+
+| Item | Details |
+|---|---|
+| Purpose | Statistics and scientific research (analysing and improving learning outcomes, service features, and AI feedback quality) |
+| Data | Learning records and results, learning profile, usage data, and learning input with names, contact details and other identifiers deleted or replaced |
+| Processing period | Up to three years from pseudonymisation; destroyed without delay once the purpose is met |
+| Disclosure to third parties | None. If disclosure becomes necessary, the recipient, purpose, and data will be published in this policy first |
+| Safeguards | Separate storage of and access control over the additional information needed to restore identity, processing records, a ban on re-identification, and re-identification risk checks |
+
+Pseudonymised data is never used to identify users and is not provided for training external AI models.
 
 ## 7. Cookies, device storage, and this website
 
@@ -114,9 +145,9 @@ Use device or browser controls to clear local data. To request deletion of serve
 
 You or an authorised representative may request access, correction, deletion, restriction of processing, or withdrawal of consent, as provided by applicable law.
 
-Email **smulsmul2020@gmail.com** with the subject “Malkko privacy request,” your username, and the type of request. Do not send passwords, session cookies, or a full identification document. We use proportionate ownership or authority checks and provide the result, or any lawful limitation and objection procedure, within the applicable deadline.
+Email **smulsmul2020@gmail.com** with the subject “Malkko privacy request,” the type of request, and the sign-in method and nickname you use. Do not send passwords, session cookies, or a full identification document. We use proportionate ownership or authority checks and provide the result, or any lawful limitation and objection procedure, within the applicable deadline.
 
-You can delete your account and learning records immediately in the app under **Me → Delete account**. There is no export screen; access and copy requests are handled through the email above under applicable law. Deleting the account does not cancel an app-store subscription, so cancel it in the store first.
+You can delete your account and learning records immediately in the app under **Me → Delete account** (the anonymous statistics in section 6 are not personal data and remain). You can edit or clear the optional learning-profile answers any time under **Me → Learning profile**. There is no export screen; access and copy requests are handled through the email above. Deleting the account does not cancel an app-store subscription, so cancel it in the store first.
 
 ## 9. Security and incidents
 
@@ -124,13 +155,17 @@ Current code includes password hashing, session validation, administrator author
 
 We investigate service outages separately from personal data breaches. If a breach or security incident occurs, we assess its scope and meet applicable reporting, user notification, and remedy duties. An external attack does not automatically remove these duties or legal liability.
 
-## 10. Age
+## 10. Age, children, and young people
 
-Malkko is available to **adults aged 19 or older**. Users confirm the age requirement on the sign-up screen. If we discover data from a child under 14 processed without the required legal procedure, we restrict access and take necessary deletion and protective measures.
+Malkko is available to users **aged 14 or older**; users confirm the age requirement on the sign-up screen. We do not collect personal data of children under 14; if we learn that a child under 14 has signed up, we restrict access and destroy the data without delay.
+
+Users aged 14 to 18 may sign up with their own consent. Buying paid products requires a legal guardian's consent, as set out in the Paid Service & Billing Terms. AI features apply safety instructions written with young users in mind and screen learner input.
 
 ## 11. Changes
 
-Changes and their effective date will be posted here. Material changes affecting user rights will be clearly notified in advance. Updating this policy or continued use does not replace consent where separate consent is legally required.
+Changes and their effective date are posted on this page at least 7 days before they take effect (30 days for changes that significantly affect user rights) and announced in the app. Processing that legally requires separate consent is never replaced by a policy update or continued use; we ask for consent.
+
+**Changes effective 9 December 2026:** the eligible age is now 14 or older (section 10); optional learning profile, usage data and reasons for leaving were added (section 2); the recipients, data and retention of AI transfers and cloud hosting processing were specified (section 5); and anonymous statistics after deletion, pseudonymised data, and inactive accounts were added (section 6).
 
 ## 12. Contact and redress
 

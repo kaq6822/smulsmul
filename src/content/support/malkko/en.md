@@ -1,10 +1,10 @@
 ---
-lastUpdated: 2026-11-29
+lastUpdated: 2026-12-02
 ---
 
 ## Sign-up and access
 
-Sign up in the app with a Google or Apple account (ages 19 and older). A free account includes one level assessment and one trial lesson; a Malkko Premium subscription unlocks all learning features. Contact us at the address below with any questions.
+Sign up in the app with a Google or Apple account (ages 14 and older; users under 19 need a guardian's consent to subscribe). A free account includes one level assessment and one trial lesson; a Malkko Premium subscription unlocks all learning features. Contact us at the address below with any questions.
 
 **smulsmul2020@gmail.com**
 
@@ -16,7 +16,7 @@ Do not send passwords, session cookies, API keys, or other users' data. Report o
 
 ## Account deletion
 
-**In the app:** Malkko → **Me** tab → **Delete account** → confirm. The account and its assessments, learning plan, practice records, conversations, and wrong-word list are deleted immediately and cannot be restored. For accounts created with Apple, the Sign in with Apple link is also revoked.
+**In the app:** Malkko → **Me** tab → **Delete account** → confirm. The account and its assessments, learning plan, practice records, vocabulary records, conversations, wrong-word list, and learning profile are deleted immediately and cannot be restored. Only anonymous statistics that cannot identify you remain (levels, counts and scores of learning activity, never text you wrote); see section 6 of the Privacy Policy. For accounts created with Apple, the Sign in with Apple link is also revoked.
 
 **If you cannot use the app:** email us with the subject **“Malkko account deletion request”** and the details below. We delete the same data after verification.
 

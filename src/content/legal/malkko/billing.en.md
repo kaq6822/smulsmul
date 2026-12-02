@@ -2,8 +2,8 @@
 title: Paid Service & Billing Terms
 type: billing
 status: published
-effectiveDate: 2026-11-29
-lastUpdated: 2026-11-29
+effectiveDate: 2026-12-09
+lastUpdated: 2026-12-02
 ---
 
 These terms apply to purchases of paid **Malkko** products from **smulsmul**, represented by Beomjun Kang, Business Registration No. 815-31-01725.
@@ -36,9 +36,13 @@ The purchase interface must clearly present:
 
 A paid contract forms after the user reviews the conditions, gives the required explicit consent, payment is authorised, and the Operator accepts provision. Purchase conditions and the applicable terms version must be available in a form the user can retain.
 
+### Purchases by minors
+
+Users under 19 need a legal guardian's consent to buy paid products. A purchase made without that consent may be cancelled by the minor or the guardian. Cancellation may be limited under applicable law where the purchase was within property the guardian allowed the minor to dispose of (such as pocket money) or where the minor used deception to make it appear that they were an adult or had the guardian's consent. Request cancellation through the store's refund process or the contact below; the Operator may ask for the minimum information needed to confirm the user's age and the guardian relationship.
+
 ## 2. Price and access period
 
-Final prices and allowances are established in the actual purchase interface. Cost estimates or planning prices in other documents are not sale conditions.
+Final prices and allowances are established in the actual purchase interface. Cost estimates or planning prices in other documents are not sale conditions. The Operator may change products, prices, and their composition; new prices apply to purchases made after the change or to subscriptions whose renewal at the new price has been agreed.
 
 Access begins and ends at the disclosed times. Time lost because the Operator cannot provide the service is not automatically treated as delivered access. Products will not be sold with unclear time zones, periods, or reset rules.
 
@@ -110,5 +114,7 @@ Provide only necessary details, such as your username, payment channel, order nu
 - Billing and refund contact: **smulsmul2020@gmail.com**
 - Consumer advice: [1372 Consumer Counseling Center](https://www.ccn.go.kr)
 - Content mediation: [Content Dispute Resolution Committee](https://www.kcdrc.kr)
+
+**Changes effective 9 December 2026:** added rules on purchases by minors (section 1) and on changes to products and prices (section 2).
 
 Other matters follow the Terms of Service and applicable law. Mandatory consumer rights prevail and are not restricted by translation differences.
