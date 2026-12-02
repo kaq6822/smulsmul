@@ -2,8 +2,8 @@
 title: Terms of Service
 type: terms
 status: published
-effectiveDate: 2026-11-29
-lastUpdated: 2026-11-29
+effectiveDate: 2026-12-09
+lastUpdated: 2026-12-02
 ---
 
 These terms govern **Malkko**, provided by **smulsmul**, represented by Beomjun Kang, Business Registration No. 815-31-01725 (“Operator”). Contact: **smulsmul2020@gmail.com**.
@@ -18,7 +18,7 @@ The Privacy Policy governs personal data. If paid products are introduced, the P
 
 ## 2. Agreement and eligibility
 
-An agreement is formed when the user authenticates with a Google or Apple account, chooses a nickname on the sign-up screen, and completes sign-up by accepting the required items (being 19 or older, these terms, and the collection and use of personal data including its international transfer for AI processing). The Operator records the accepted terms version and time. Visiting a page or authenticating with a social account alone does not form an agreement.
+An agreement is formed when the user authenticates with a Google or Apple account, chooses a nickname on the sign-up screen, and completes sign-up by accepting the required items (being 19 or older, these terms, and the collection and use of personal data including its international transfer for AI processing). The personalised-learning questions on the sign-up screen, such as learning goal and age band, are optional; leaving them blank does not limit sign-up or use. The Operator records the accepted terms version and time. Visiting a page or authenticating with a social account alone does not form an agreement.
 
 Malkko is available to **adults aged 19 or older**. Users confirm the age requirement at sign-up. Users requiring special legal consent or protection will not be recruited without the required process. The same requirement applies to accounts the Operator creates for administration.
 
@@ -41,7 +41,7 @@ The Operator may create accounts, adjust roles, reset passwords, or deactivate a
 
 You retain rights in answers and conversations to the extent those rights belong to you. The Operator processes them only as necessary to provide the service, maintain records, protect security, and handle requests. The Privacy Policy and applicable law govern personal data.
 
-This clause does not grant unlimited rights to use your text for advertising, separate model training, or sale. Exclusive rights in AI output are not guaranteed. Do not use output to infringe others' rights.
+This clause does not grant unlimited rights to use your text for advertising, separate model training, or sale. The Operator may use statistical information that cannot identify individuals (which never includes text you wrote) for service improvement, analysis of learning outcomes, and preparing and providing aggregate reports; section 6 of the Privacy Policy explains how it is created and its scope. Exclusive rights in AI output are not guaranteed. Do not use output to infringe others' rights.
 
 The software, brand, designs, and Operator-created content belong to their respective rights holders. Ordinary use for personal learning is permitted.
 
@@ -81,7 +81,7 @@ Free account use does not automatically authorise a paid conversion or charge. W
 
 ## 10. Withdrawal and closure
 
-You may end the agreement and delete your account at any time in the app under **Me → Delete account**. Deletion immediately removes the account and learning records and cannot be undone. If you cannot use the app, you may request deletion by email.
+You may end the agreement and delete your account at any time in the app under **Me → Delete account**. Deletion immediately removes the account and learning records and cannot be undone. Anonymous statistics that cannot identify you remain as described in section 6 of the Privacy Policy. The question about reasons for leaving on the deletion screen is optional. If you cannot use the app, you may request deletion by email.
 
 **Deleting your account does not cancel an app-store subscription.** Cancel it in Google Play or App Store subscription management; the app reminds you before deletion.
 

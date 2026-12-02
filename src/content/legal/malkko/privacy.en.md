@@ -2,8 +2,8 @@
 title: Privacy Policy
 type: privacy
 status: published
-effectiveDate: 2026-11-29
-lastUpdated: 2026-11-29
+effectiveDate: 2026-12-09
+lastUpdated: 2026-12-02
 ---
 
 **smulsmul**, represented by Beomjun Kang, Business Registration No. 815-31-01725 (“Operator”), explains how **Malkko** handles personal data. The privacy contact is **Beomjun Kang / smulsmul2020@gmail.com**.
@@ -24,6 +24,9 @@ Accounts are created by **signing up with a Google or Apple account**. We never 
 | Authentication and abuse prevention | Session token hash, creation, expiry and last-use times, last login, failed attempts and lock status, request counts and time windows | Contract performance and service security. Any separate legitimate-interest ground requires an assessment of necessity, proportionality, and individual rights |
 | Learning input | Assessment answers, practice attempts and revisions, coaching and free-conversation text, saved words and context | Delivering requested assessments, exercises, feedback, conversations, and reviews |
 | Learning results | AI responses and summaries, estimated level, learning type, scores and error categories, plans and progress, memory cards and review times, streaks, learning events, related conversation identifiers | Personalised learning and continuity, as necessary for the service contract |
+| Learning profile (optional) | Learning goal, age band, occupation group, how you found Malkko, and English test results you report (test, grade or score band, month taken) | Personalised learning, service improvement and usage statistics. **Every feature works without it**; edit or clear it any time under Me → Learning profile. Processed only when you choose an answer on screen |
+| Usage and acquisition data | App opens, views of the premium screen and what led to them, subscription purchase start, completion, cancellation, failure and restore attempts with their times, sign-up platform (Android, iOS, web), and campaign values in the address of your first web visit (utm_source, utm_medium, utm_campaign) | Running and improving the service, statistics on use, return visits and purchases, investigating payment errors. Recorded only on our own server and not shared with advertisers or other third parties |
+| Reasons for leaving (optional) | The reasons you choose on the account deletion screen | Service improvement. Never linked to the account; kept only in the anonymous statistics in section 6 |
 | AI reply reports | The reported AI reply, feature, reason and note, report and handling times | Reviewing and improving inappropriate or wrong AI output. Deleted with the account |
 | Support | Sender email, account identifiers, messages and attachments supplied by the user, handling records | Responding to requests, verifying ownership, and resolving disputes, on the relevant request or legal ground |
 | Connection and operations | Request times, errors and processing status, and technical connection data such as IP addresses | Communication, troubleshooting, and security |
@@ -34,11 +37,11 @@ Learning assessments may be generated automatically. They are not official decis
 
 ## 3. Collection and information to avoid
 
-Information is obtained through Google or Apple authentication and the sign-up form, login, learning input, app-store subscriptions, records generated during service use, and support emails.
+Information is obtained through Google or Apple authentication and the sign-up form (including optional questions), login, learning input, the Me → Learning profile screen, app-store subscriptions, records generated during service use, optional answers on the account deletion screen, and support emails.
 
 Use fictional names and situations for practice. Do not enter identification numbers, passwords, health or financial information, other people's personal data, or workplace secrets. Personal information included in your text may become part of learning records and AI processing.
 
-The current app does not include advertising, behavioural analytics, or third-party crash analytics SDKs. Audio recording, microphone conversations, contacts, photos, and precise-location collection are not current features. Relevant notices, permissions, and consent procedures must precede any such additions.
+The current app does not include advertising, behavioural analytics, or third-party crash analytics SDKs. The usage data in section 2 is recorded only on our own server. Audio recording, microphone conversations, contacts, photos, and precise-location collection are not current features. Relevant notices, permissions, and consent procedures must precede any such additions.
 
 ## 4. Leaderboard visibility
 
@@ -77,7 +80,7 @@ If you do not want further AI transfers, stop submitting learning text and reque
 
 Google and Apple process sign-in and payment data under their own privacy policies.
 
-We do not sell personal data. Disclosures beyond the leaderboard and properly disclosed processing and transfers require a lawful basis or separate consent where required. A broad reference to service improvement does not authorise unlimited use of learning conversations for advertising or separate model training.
+We do not sell personal data. Anything we publish or share externally, such as statistical reports, is limited to aggregates of the anonymous statistics in section 6; we never provide individual-level records or figures for groups small enough to single someone out. Disclosures beyond the leaderboard and properly disclosed processing and transfers require a lawful basis or separate consent where required. A broad reference to service improvement does not authorise unlimited use of learning conversations for advertising or separate model training.
 
 ## 6. Retention and deletion
 
@@ -85,13 +88,24 @@ We retain personal data for as long as necessary for its processing purpose and 
 
 | Data | Retention rule |
 |---|---|
-| Account and learning records | While necessary for the account and learning service. Deleting the account in the app removes them immediately; other withdrawal or deletion requests, or fulfilment of the purpose, lead to deletion without delay, except specific legally retained records |
+| Account, learning records, learning profile, and usage data | While necessary for the account and learning service. Deleting the account in the app removes them immediately (except the anonymous statistics below); other withdrawal or deletion requests, or fulfilment of the purpose, lead to deletion without delay, except specific legally retained records |
 | Social sign-in and subscription data | Deleted with the account. Payment and refund transaction records are kept by Google or Apple, which process the payments, under their own rules |
 | Authentication sessions | Server-side login validity is 12 hours. Expiry, logout, or password reset invalidates access. |
 | Rate-limit records | Valid through at most the next window after the relevant request window. Requests clean up expired records |
 | Separate security and error logs | A maximum of 90 days from creation, using only necessary fields. Any separate incident preservation must identify its basis, scope, and duration |
 | General support | A maximum of one year after closure, unless a specific statutory complaint or dispute retention period applies |
 | Backups | A rotation maximum of 30 days, with verified isolation, access control and expiry, and deletion requests reapplied after restoration |
+
+### Anonymous statistics kept after deletion
+
+When you delete your account, just before your personal data is erased we create **statistical information that cannot identify you** and keep it. It is built so that it cannot be linked back to the account or to you:
+
+- The account ID is replaced by a **new random value** generated for each deletion. No mapping to the account and no value derived from the account ID, email, or social sign-in identifier is kept, so signing up again does not reconnect it.
+- Your nickname, email, social sign-in data, purchase tokens, text you wrote (assessment and practice answers, free conversations, wrong words and sentences), AI-written memory cards and summaries about you, and report contents are **not kept**.
+- Only numbers, statuses, and app-defined codes remain: assessment level and scores, counts and scores of lessons, practice, vocabulary and conversations, your optional learning-profile answers and the test and grade of reported test results, sign-up platform and campaign values, whether you ever subscribed, types of usage events, chosen reasons for leaving, and how the account was deleted (by you, by the Operator, or by revoking Sign in with Apple).
+- Times are kept only as the **month you signed up** and **time elapsed since sign-up**, not exact dates.
+
+This information is used for service improvement, analysis of learning outcomes, usage statistics, and aggregate reports, and is kept while the service operates. External publication or sharing is limited to aggregates, and figures for small groups are not published. We do not attempt to re-identify anyone from it.
 
 Account **deactivation is not deletion**. Removing the app or signing out does not erase server-side learning records.
 
@@ -116,7 +130,7 @@ You or an authorised representative may request access, correction, deletion, re
 
 Email **smulsmul2020@gmail.com** with the subject “Malkko privacy request,” your username, and the type of request. Do not send passwords, session cookies, or a full identification document. We use proportionate ownership or authority checks and provide the result, or any lawful limitation and objection procedure, within the applicable deadline.
 
-You can delete your account and learning records immediately in the app under **Me → Delete account**. There is no export screen; access and copy requests are handled through the email above under applicable law. Deleting the account does not cancel an app-store subscription, so cancel it in the store first.
+You can delete your account and learning records immediately in the app under **Me → Delete account** (the anonymous statistics in section 6 are not personal data and remain). You can edit or clear the optional learning-profile answers any time under **Me → Learning profile**. There is no export screen; access and copy requests are handled through the email above under applicable law. Deleting the account does not cancel an app-store subscription, so cancel it in the store first.
 
 ## 9. Security and incidents
 
@@ -130,7 +144,9 @@ Malkko is available to **adults aged 19 or older**. Users confirm the age requir
 
 ## 11. Changes
 
-Changes and their effective date will be posted here. Material changes affecting user rights will be clearly notified in advance. Updating this policy or continued use does not replace consent where separate consent is legally required.
+Changes and their effective date will be posted here.
+
+**Changes effective 9 December 2026:** added the optional learning profile (learning goal, age band, occupation group, how you found Malkko, test results), usage and acquisition data, and optional reasons for leaving, and described how the anonymous statistics kept after deletion are created and used (sections 2, 3, 5, 6, and 8). Material changes affecting user rights will be clearly notified in advance. Updating this policy or continued use does not replace consent where separate consent is legally required.
 
 ## 12. Contact and redress
 
