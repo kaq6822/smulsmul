@@ -4,8 +4,8 @@ import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  site: 'https://kaq6822.github.io',
-  base: '/smulsmul',
+  site: 'https://smulsmul.com',
+  base: '/',
   trailingSlash: 'always',
   i18n: {
     defaultLocale: 'ko',

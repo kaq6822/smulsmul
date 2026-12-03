@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kaq6822.github.io/smulsmul/sitemap-index.xml
+Sitemap: https://smulsmul.com/sitemap-index.xml
