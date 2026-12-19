@@ -8,9 +8,10 @@ interface Props {
   lang: Lang;
   title: string;
   description?: string;
+  notFound?: boolean;
 }
 
-const { lang, title, description } = Astro.props;
+const { lang, title, description, notFound = false } = Astro.props;
 const strings = t(lang);
 const desc = description ?? strings.siteDescription;
 
@@ -33,17 +34,19 @@ const base = withBase('');
     <title>{title}</title>
     <meta name="description" content={desc} />
     <link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
+    {notFound ? <meta name="robots" content="noindex" /> : <>
     <link rel="canonical" href={canonicalUrl} />
     <link rel="alternate" hreflang="ko" href={koUrl} />
     <link rel="alternate" hreflang="en" href={enUrl} />
     <link rel="alternate" hreflang="x-default" href={koUrl} />
+    </>}
     <link rel="sitemap" href={withBase('/sitemap-index.xml')} />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={desc} />
-    <meta property="og:url" content={canonicalUrl} />
+    {!notFound && <meta property="og:url" content={canonicalUrl} />}
     <meta name="generator" content={Astro.generator} />
-    <script is:inline define:vars={{ base, pageLang: lang }}>
+    <script is:inline define:vars={{ base, pageLang: lang, notFound }}>
       // 언어 자동 전환: 사용자가 토글로 선택한 언어(localStorage) > 브라우저 언어.
       // 한국어가 아닌 브라우저는 영어판으로 보낸다. 렌더링 전에 실행되어 깜빡임을 막는다.
       (function () {
@@ -56,7 +59,7 @@ const base = withBase('');
               : (navigator.language || '').toLowerCase().indexOf('ko') === 0
                 ? 'ko'
                 : 'en';
-          if (desired !== pageLang) {
+          if (!notFound && desired !== pageLang) {
             var rel = location.pathname.slice(base.length) || '/';
             var target = null;
             if (desired === 'en') {
@@ -85,7 +88,7 @@ const base = withBase('');
     </script>
   </head>
   <body class="min-h-dvh bg-white text-slate-800 antialiased flex flex-col">
-    <Header lang={lang} />
+    <Header lang={lang} notFound={notFound} />
     <main class="flex-1">
       <slot />
     </main>

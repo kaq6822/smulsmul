@@ -3,12 +3,13 @@ import { basePathOf, localizePath, t, type Lang } from '../lib/i18n';
 
 interface Props {
   lang: Lang;
+  notFound?: boolean;
 }
 
 const { lang } = Astro.props;
 const strings = t(lang);
 
-const basePath = basePathOf(Astro.url.pathname);
+const basePath = Astro.props.notFound ? '/' : basePathOf(Astro.url.pathname);
 const toggleHref = localizePath(basePath, lang === 'ko' ? 'en' : 'ko');
 const homeHref = localizePath('/', lang);
 ---

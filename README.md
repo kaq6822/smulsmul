@@ -14,6 +14,7 @@ smulsmul 모바일 앱들의 랜딩 페이지, 개인정보처리방침, 지원 
 /apps/<app>/             앱 랜딩
 /apps/<app>/privacy/     개인정보처리방침  ← 스토어 심사 제출용 영구 URL
 /apps/<app>/terms/       이용약관
+/apps/<app>/ai/          생성형 AI 이용 안내 (문서가 있는 앱만)
 /apps/<app>/billing/     유료서비스·결제 약관 (문서가 있는 앱만)
 /apps/<app>/operations/  운영·장애 대응 정책 (문서가 있는 앱만)
 /apps/<app>/support/     지원·문의
