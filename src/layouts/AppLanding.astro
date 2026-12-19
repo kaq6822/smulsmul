@@ -18,6 +18,7 @@ const {
   name,
   tagline,
   icon,
+  featureGraphic,
   screenshots,
   playStoreUrl,
   appStoreUrl,
@@ -81,6 +82,15 @@ const legalLinks = [
           appStoreUrl={appStoreUrl}
         />
       </div>}
+      {featureGraphic && (
+        <img
+          src={withBase(featureGraphic.src)}
+          alt={featureGraphic.alt}
+          width="1024"
+          height="500"
+          class="mx-auto mt-10 h-auto w-full max-w-3xl rounded-2xl border border-slate-100"
+        />
+      )}
     </div>
   </section>
 
@@ -103,6 +113,16 @@ const legalLinks = [
               <p class="mt-2 text-sm leading-relaxed text-slate-600">
                 {f.description}
               </p>
+              {f.illustration && (
+                <img
+                  src={withBase(f.illustration)}
+                  alt=""
+                  width="128"
+                  height="128"
+                  class="mx-auto mt-4 h-32 w-32 object-contain"
+                  loading="lazy"
+                />
+              )}
             </div>
           ))}
         </div>
@@ -116,10 +136,10 @@ const legalLinks = [
       <section class="mx-auto max-w-5xl px-5 py-8">
         <h2 class="text-2xl font-bold text-slate-900">{strings.screenshots}</h2>
         <div class="mt-6 flex gap-4 overflow-x-auto pb-4">
-          {screenshots.map((src) => (
+          {screenshots.map((shot) => (
             <img
-              src={withBase(src)}
-              alt={`${name} 스크린샷`}
+              src={withBase(typeof shot === 'string' ? shot : shot.src)}
+              alt={typeof shot === 'string' ? `${name} · ${strings.screenshots}` : shot.alt}
               class="h-96 w-auto shrink-0 rounded-2xl border border-slate-100 shadow-sm"
               loading="lazy"
             />

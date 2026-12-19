@@ -7,9 +7,20 @@ status: released
 availabilityNote: Sign up with a Google or Apple account and try a level assessment and a trial lesson for free.
 order: 5
 themeColor: '#FF7A2F'
+featureGraphic:
+  src: /images/malkko/feature-graphic.png
+  alt: Malkko English practice with Komi, an AI tutor, and OPIc free conversation
+screenshots:
+  - src: /images/malkko/phone-01-home.png
+    alt: Today tab showing the daily lesson and study streak
+  - src: /images/malkko/phone-02-learn.png
+    alt: Learn tab showing the personalised learning path and unit progress
+  - src: /images/malkko/phone-03-talk.png
+    alt: OPIc free conversation about weekend routines
 features:
   - title: Start with your own answers
-    description: Explore the difference between recognising a sentence and producing one to find your starting point.
+    description: See what you can recognise and what you can express in English, then share your result as a level poster.
+    illustration: /images/malkko/diagnostic-komi.webp
   - title: One sentence at a time
     description: Write first, use a short hint to try again, and apply the pattern to a different subject or situation.
   - title: A path shaped by your practice
@@ -17,7 +28,10 @@ features:
   - title: Recall what you have learned
     description: Keep useful expressions and recurring mistakes in memory cards, then try them again later.
   - title: Keep a conversation going
-    description: Practise everyday and OPIc-style topics through text, with focused feedback and follow-up questions.
+    description: Type your answers on everyday and OPIc topics, get corrections and follow-up questions, and play English replies aloud when you want.
+  - title: OPIc mock exam
+    description: Listen and respond to 12 or 15 questions in 40 minutes. AI reviews your submitted answer text and gives an estimated level and feedback for your next practice.
+    illustration: /images/malkko/opic-komi.webp
   - title: Continue your progress
     description: Revisit assessments, learning progress, saved words, and conversations in your account.
 ---
@@ -35,10 +49,10 @@ For example, after making “I got up early yesterday,” you might try “Did h
 
 ## Before you use Malkko
 
-Malkko uses **generative AI** to create assessment prompts, English corrections, practice exercises, and text conversation replies. Free conversation currently uses **text**. AI assessments and feedback support practice; they do not certify a test score or guarantee a learning outcome.
+Malkko uses **generative AI** to create assessment prompts, English corrections, practice exercises, text conversation replies, and mock exam feedback. The OPIc mock exam requires microphone access. You can dictate your answers or record them for playback and type them yourself. AI reviews the content and organisation of the text you submit. It does not score pronunciation or speaking speed. The estimated level is for practice.
 
 Your learning text and relevant conversation context are sent to **external AI services** to generate feedback. Avoid entering real names, contact details, health information, workplace secrets, or other information unnecessary for practice. See the Generative AI Notice and Privacy Policy below for details.
 
-A free account includes one level assessment and one personalised trial lesson. Daily personalised lessons, the AI tutor, and free conversation come with **Malkko Premium**, an auto-renewing app-store subscription; the price is shown at purchase. Malkko is for users aged 14 or older.
+A free account includes one level assessment and one personalised trial lesson. Daily personalised lessons, the AI tutor, free conversation, and the OPIc mock exam come with **Malkko Premium**, an auto-renewing app-store subscription; the price is shown at purchase. Malkko is for users aged 14 or older.
 
 See **Support** below for account deletion and service enquiries.

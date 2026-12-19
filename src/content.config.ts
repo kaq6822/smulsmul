@@ -9,7 +9,11 @@ const apps = defineCollection({
     name: z.string(),
     tagline: z.string(),
     icon: z.string().optional(),
-    screenshots: z.array(z.string()).default([]),
+    featureGraphic: z.object({ src: z.string(), alt: z.string() }).optional(),
+    screenshots: z.array(z.union([
+      z.string(),
+      z.object({ src: z.string(), alt: z.string() }),
+    ])).default([]),
     playStoreUrl: z.string().url().optional(),
     appStoreUrl: z.string().url().optional(),
     supportEmail: z.string().email(),
@@ -18,7 +22,11 @@ const apps = defineCollection({
     order: z.number().default(0),
     themeColor: z.string().default('#6366f1'),
     features: z
-      .array(z.object({ title: z.string(), description: z.string() }))
+      .array(z.object({
+        title: z.string(),
+        description: z.string(),
+        illustration: z.string().optional(),
+      }))
       .default([]),
   }),
 });
