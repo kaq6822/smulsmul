@@ -5,10 +5,16 @@ export type LegalType = CollectionEntry<'legal'>['data']['type'];
 
 /** 출시·미리보기 앱의 언어별 경로 목록 (placeholder 앱은 제외한다) */
 export async function appPaths(lang: Lang) {
-  const entries = await getCollection(
+  const apps = await getCollection(
     'apps',
-    (e) => e.id.endsWith(`/${lang}`) && e.data.status !== 'coming-soon',
+    (e) => e.data.status !== 'coming-soon',
   );
+  const entries = apps.filter((e) => e.id.endsWith(`/${lang}`));
+  const translated = new Set(entries.map((e) => e.id.split('/')[0]));
+  for (const app of apps) {
+    const slug = app.id.split('/')[0];
+    if (!translated.has(slug)) throw new Error(`앱 페이지 누락: ${slug}/${lang}`);
+  }
   return entries.map((entry) => ({
     params: { app: entry.id.split('/')[0] },
     props: { entry },
@@ -26,8 +32,12 @@ export async function legalPaths(lang: Lang, type: LegalType) {
   for (const { params, props } of apps) {
     const entry = docs.find((doc) => doc.id === `${params.app}/${type}.${lang}`);
     if (entry) paths.push({ params, props: { entry, appEntry: props.entry } });
-    else if (type === 'privacy' || type === 'terms') {
-      console.warn(`Entry ${params.app}/${type}.${lang} not found.`);
+    else if (
+      type === 'privacy' ||
+      type === 'terms' ||
+      docs.some((doc) => doc.id.startsWith(`${params.app}/`))
+    ) {
+      throw new Error(`정책 문서 누락: ${params.app}/${type}.${lang}`);
     }
   }
   return paths;
