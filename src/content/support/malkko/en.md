@@ -1,5 +1,5 @@
 ---
-lastUpdated: 2026-12-02
+lastUpdated: 2026-12-12
 ---
 
 ## Sign-up and access
@@ -38,9 +38,13 @@ After proportionate ownership checks, the Operator provides the result or any la
 
 The current technical ceiling is 400 AI requests per account per day, resetting at 9:00 a.m. Korea Standard Time. Short-term feature limits also apply. This is not a paid allowance, and some errors and retries may count.
 
-AI assessments and corrections are practice aids rather than official exam results. Free conversation is currently text-based. To ask for a feedback review, share the relevant screen and only the minimum necessary context.
+AI assessments and corrections are practice aids rather than official exam results. Free conversation uses text, and you can play English replies aloud using your device’s speech features. To ask for a feedback review, share the relevant screen and only the minimum necessary context.
 
 You can report an inappropriate or wrong AI reply right in the app with **Report** under the reply. To report by email, use the subject “Malkko AI result report.” Include the feature, time, relevant excerpt, and reason. Remove personal information before sending.
+
+## OPIc mock exam
+
+Open **OPIc mock exam** from the Today or Conversation screen. Allow microphone access to start. If speech recognition is unavailable, record your answer, play it back on the results screen, and type the answer there. AI grading uses the text you submit. If a question or recording does not play, check your device or browser audio settings.
 
 ## Subscriptions and payments
 

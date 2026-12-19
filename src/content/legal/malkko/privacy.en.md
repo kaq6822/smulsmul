@@ -3,7 +3,7 @@ title: Privacy Policy
 type: privacy
 status: published
 effectiveDate: 2026-12-09
-lastUpdated: 2026-12-02
+lastUpdated: 2026-12-12
 ---
 
 **smulsmul**, represented by Beomjun Kang, Business Registration No. 815-31-01725 (“Operator”), explains how **Malkko** handles personal data. The privacy contact is **Beomjun Kang / smulsmul2020@gmail.com**.
@@ -24,7 +24,7 @@ Required items are processed to enter into and perform the service contract (Per
 | Social sign-in | The account identifier (sub) provided by Google or Apple, the verified email address of a Google account, and a token used to revoke Sign in with Apple | Sign-in and account identification; revoking Sign in with Apple on account deletion. Name and email are not requested from Apple |
 | Subscription | Store, product ID, purchase token or transaction ID, subscription status, expiry and auto-renewal state, verification time | Verifying subscriptions and providing premium features. **Card numbers and other payment details are handled by Google and Apple; we do not receive them** |
 | Authentication and abuse prevention | Session token hash, creation, expiry and last-use times, last login, failed attempts and lock status, request counts and time windows | Contract performance and service security. Any separate legitimate-interest ground requires an assessment of necessity, proportionality, and individual rights |
-| Learning input | Assessment answers, practice attempts and revisions, coaching and free-conversation text, saved words and context, vocabulary study results | Delivering requested assessments, exercises, feedback, conversations, and reviews. For regular accounts, input is automatically checked for harmful content before it is sent to AI (section 5) |
+| Learning input | Assessment answers, practice attempts and revisions, coaching and free-conversation text, OPIc mock exam answer text submitted for grading, saved words and context, vocabulary study results | Delivering requested assessments, exercises, feedback, conversations, and reviews. For regular accounts, input is automatically checked for harmful content before it is sent to AI (section 5) |
 | Learning results | AI responses and summaries, estimated level, learning type, scores and error categories, plans and progress, memory cards and review times, streaks, learning events, related conversation identifiers | Personalised learning and continuity, as necessary for the service contract |
 | Learning profile (optional) | Learning goal, age band, occupation group, how you found Malkko, and English test results you report (test, grade or score band, month taken) | Personalised learning, service improvement and usage statistics. **Every feature works without it**; edit or clear it any time under Me → Learning profile. Processed only when you choose an answer on screen |
 | Usage and acquisition data | App opens, views of the premium screen and what led to them, subscription purchase start, completion, cancellation, failure and restore attempts with their times, sign-up platform (Android, iOS, web), and campaign values in the address of your first web visit (utm_source, utm_medium, utm_campaign) | Running and improving the service, statistics on use, return visits and purchases, investigating payment errors. Recorded only on our own server and not shared with advertisers or other third parties |
@@ -43,7 +43,9 @@ Information is obtained through Google or Apple authentication and the sign-up f
 
 Use fictional names and situations for practice. Do not enter identification numbers, passwords, health or financial information, other people's personal data, or workplace secrets. Personal information included in your text may become part of learning records and AI processing.
 
-The current app does not include advertising, behavioural analytics, or third-party crash analytics SDKs, and we do not process behavioural data for targeted advertising. The usage data in section 2 is recorded only on servers we manage. Audio recording, microphone conversations, contacts, photos, and precise-location collection are not current features. Relevant notices, permissions, and consent procedures must precede any such additions.
+The current app does not include advertising, behavioural analytics, or third-party crash analytics SDKs, and we do not process behavioural data for targeted advertising. The usage data in section 2 is recorded only on servers we manage. We do not collect contacts, photos, or precise location.
+
+The OPIc mock exam requests microphone access. **Answer recordings** are held temporarily on your device or in your browser for playback on the results screen. Malkko does not send these recordings to its servers or to the grading AI. The app clears temporary recordings when you leave the exam screen. If you choose **speech recognition**, Malkko uses your device or browser’s recognition feature. Whether audio is processed on the platform’s servers depends on your device or browser settings and its provider’s policies. When you request **AI grading**, Malkko sends the questions and answer text through its server to external AI (section 5).
 
 ## 4. Leaderboard visibility
 
@@ -57,10 +59,10 @@ Malkko's learning data is stored on servers managed by the Operator, but some in
 
 | Recipient (country) | Data transferred | When and how | Purpose | Retention |
 |---|---|---|---|---|
-| **OpenAI, L.L.C.** (United States) — all accounts | Learning input (assessment answers, practice answers, coaching and free-conversation text), relevant prior conversation, assessment summaries and related learning records, words you look up and their context | Each time you use an AI feature, over an encrypted network connection (TLS) | Generating AI exercises, feedback, conversations and summaries; automatic screening of learner input for harmful content (Moderation) | Requests are sent with response storage turned off. Under OpenAI's API policies, data may be kept for up to 30 days for abuse monitoring and, by default, is not used to train OpenAI's models |
+| **OpenAI, L.L.C.** (United States) — all accounts | Learning input (assessment answers, practice answers, coaching and free-conversation text, OPIc mock exam answer text submitted for grading), relevant prior conversation, assessment summaries and related learning records, words you look up and their context | Each time you use an AI feature, over an encrypted network connection (TLS) | Generating AI exercises, feedback, conversations and summaries, and grading mock exams; automatic screening of learner input for harmful content (Moderation) | Requests are sent with response storage turned off. Under OpenAI's API policies, data may be kept for up to 30 days for abuse monitoring and, by default, is not used to train OpenAI's models |
 | **Anthropic, PBC** (United States), **Google LLC** (United States), and OpenAI above — only certain accounts designated by the Operator | As above | As above | Providing AI features to internal and trial accounts invited or designated by the Operator | Sent only after the user of that account has been told the providers and terms separately and has consented; retention follows each company's terms |
 
-To refuse the transfer, do not give consent on the sign-up or re-consent screen. Features that need AI (assessment, lessons, tutor, free conversation) are then unavailable, but your rights over existing data, such as access and deletion, are not limited. You may withdraw consent by deleting the account or by email.
+To refuse the transfer, do not give consent on the sign-up or re-consent screen. Features that need AI (assessment, lessons, tutor, free conversation, mock exam grading) are then unavailable, but your rights over existing data, such as access and deletion, are not limited. You may withdraw consent by deleting the account or by email.
 
 ### 5-2. Processing on our behalf and storage (including abroad)
 
