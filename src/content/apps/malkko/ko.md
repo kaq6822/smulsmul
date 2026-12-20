@@ -20,7 +20,6 @@ screenshots:
 features:
   - title: 내 답변에서 시작하는 진단
     description: 문장을 알아보는 능력과 직접 만드는 능력을 살펴보고, 진단 결과를 레벨 포스터로 공유할 수 있습니다.
-    illustration: /images/malkko/diagnostic-komi.webp
   - title: 한 문장씩 이어가는 코칭
     description: 먼저 직접 써보고, 짧은 단서로 다시 고친 뒤, 다른 주어와 상황에 적용합니다.
   - title: 나에게 맞는 학습 경로
@@ -31,7 +30,6 @@ features:
     description: 일상과 OPIc 주제로 영어 답변을 직접 쓰고, 후속 질문과 교정을 받습니다. 영어 답변은 원할 때 소리로 들을 수 있습니다.
   - title: OPIc 모의시험
     description: 40분 동안 12개 또는 15개 문항을 듣고 답해 보세요. 제출한 답변 텍스트를 바탕으로 AI 추정 등급과 다음 연습에 쓸 피드백을 받습니다.
-    illustration: /images/malkko/opic-komi.webp
   - title: 쌓여가는 학습 기록
     description: 진단 결과, 학습 진도, 저장한 단어와 대화 기록을 내 계정에서 이어봅니다.
 ---

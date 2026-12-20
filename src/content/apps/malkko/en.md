@@ -20,7 +20,6 @@ screenshots:
 features:
   - title: Start with your own answers
     description: See what you can recognise and what you can express in English, then share your result as a level poster.
-    illustration: /images/malkko/diagnostic-komi.webp
   - title: One sentence at a time
     description: Write first, use a short hint to try again, and apply the pattern to a different subject or situation.
   - title: A path shaped by your practice
@@ -31,7 +30,6 @@ features:
     description: Type your answers on everyday and OPIc topics, get corrections and follow-up questions, and play English replies aloud when you want.
   - title: OPIc mock exam
     description: Listen and respond to 12 or 15 questions in 40 minutes. AI reviews your submitted answer text and gives an estimated level and feedback for your next practice.
-    illustration: /images/malkko/opic-komi.webp
   - title: Continue your progress
     description: Revisit assessments, learning progress, saved words, and conversations in your account.
 ---
