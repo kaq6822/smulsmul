@@ -1,5 +1,5 @@
 ---
-lastUpdated: 2026-12-24
+lastUpdated: 2026-12-25
 ---
 
 ## Frequently asked questions
@@ -40,4 +40,7 @@ Email us with the subject “PERSOWITH privacy request”, your nickname, ID and
 - Business name: smulsmul (스물스물)
 - Representative and privacy officer: Beomjun Kang
 - Business Registration No.: 815-31-01725
+- Mail-order Business Registration No.: 2026-경기김포-6056
+- Address: 201, 2F, Bldg. B, 42 Jorimi-ro, Gimpo-si, Gyeonggi-do, Republic of Korea
+- Phone: +82-70-8028-2415
 - Email: smulsmul2020@gmail.com

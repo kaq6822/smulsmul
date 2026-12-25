@@ -2,8 +2,8 @@
 title: Privacy Policy
 type: privacy
 status: published
-effectiveDate: 2026-12-24
-lastUpdated: 2026-12-24
+effectiveDate: 2026-12-25
+lastUpdated: 2026-12-25
 ---
 
 **smulsmul** (스물스물, Representative: Beomjun Kang, Business Registration No. 815-31-01725, the “Operator”) handles personal data in the **PERSOWITH (페르소윗)** app and website under the Korean Personal Information Protection Act (PIPA) as follows.
@@ -72,11 +72,11 @@ We use the following companies to provide the Service. The database runs on serv
 | Recipient and contact | Country | Data | Purpose | When and how | Retention |
 |---|---|---|---|---|---|
 | **Supabase Pte. Ltd.** (privacy@supabase.com) | Storage: Republic of Korea. Support: Singapore, United States and others | All data in Section 1 except email enquiries | Database, sign-in, server operation | Encrypted transfer when you use the Service | As in Section 4 |
-| **Vercel Inc.** (privacy@vercel.com) | United States | IP address, access logs | Serving web pages | Encrypted transfer when you visit the website | Up to 30 days |
+| **Cloudflare, Inc.** (privacyquestions@cloudflare.com) | United States | IP address, access logs | Serving web pages | Encrypted transfer when you visit the website | Until the contract ends. Access logs are kept only for a limited period under Cloudflare’s policy |
 | **RevenueCat, Inc.** (compliance@revenuecat.com) | United States | Random user ID, transaction ID and product, payment and refund times and amounts, device and app version | Verifying store payments | Encrypted transfer when you open the purchase screen or pay | Until the service ends or deletion is requested |
 | **OpenAI OpCo, LLC** (privacy@openai.com) | United States | Trait scores, character, relationship type, chemistry score, chosen situation. **Nicknames, user IDs and individual answers are not sent** | Writing AI reports | Encrypted transfer when a **consenting user** creates an AI report | Storage is turned off in our requests. Abuse-monitoring logs up to 30 days |
 
-- Transfers to Supabase, Vercel and RevenueCat are processing and storage necessary to perform the contract (PIPA Art. 28-8(1)3). If you do not want them, you may choose not to sign up or delete your account, in which case you cannot use the Service. Nothing is sent to RevenueCat unless you open the purchase screen.
+- Transfers to Supabase, Cloudflare and RevenueCat are processing and storage necessary to perform the contract (PIPA Art. 28-8(1)3). If you do not want them, you may choose not to sign up or delete your account, in which case you cannot use the Service. Nothing is sent to RevenueCat unless you open the purchase screen.
 - **We ask for separate consent for transfers to OpenAI.** You can decline at sign-up or turn it off under **My → Settings**. Only AI reports become unavailable, and your scores are not sent for relationship reports created by friends either.
 - Our contracts prohibit use for other purposes and require security measures and control of sub-processors, and we check compliance.
 
