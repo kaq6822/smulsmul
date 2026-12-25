@@ -59,9 +59,6 @@ See the Generative AI Notice, Privacy Policy, Terms of Service, Paid Service & B
 - Business name: smulsmul
 - Representative and privacy contact: Beomjun Kang
 - Business Registration No.: 815-31-01725
-<!-- TODO (before launch): fill in after mail-order business registration; keep the app build values (SELLER_*) and store listings in sync.
-- Mail-order business registration No.:
-- Address:
-- Phone:
--->
+- Mail-order Business Registration No.: 2026-경기김포-6056
+- Phone: 070-8028-2415
 - Email: smulsmul2020@gmail.com
