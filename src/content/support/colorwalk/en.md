@@ -1,5 +1,5 @@
 ---
-lastUpdated: 2026-08-03
+lastUpdated: 2026-12-26
 ---
 
 Hello 👋
@@ -21,7 +21,7 @@ If you have any questions or encounter errors while using the app, please refer 
 
 **Q1. How is today's color determined?**
 
-> A new color is recommended daily based on information such as your location, time zone, and weather.
+> A new color is picked for you each day, avoiding colors you have recently captured in photos. Your location and the weather are not used.
 
 **Q2. Where are the photos I take stored?**
 
