@@ -21,7 +21,7 @@ If you have any questions or encounter errors while using the app, please refer 
 
 **Q1. How is today's color determined?**
 
-> A new color is picked for you each day, avoiding colors you have recently captured in photos. Your location and the weather are not used.
+> A new color is picked for you each day, avoiding colors you have recently captured in photos. Your location and the weather are not used to pick the color.
 
 **Q2. Where are the photos I take stored?**
 
