@@ -29,7 +29,7 @@ If you have any questions or encounter errors while using the app, please refer 
 
 **Q3. I'm experiencing an error.**
 
-> Please fully close and reopen the app, and check that you have the latest version. Deleting the app also deletes your photos and records, so please email us before you delete it.
+> Please fully close and reopen the app, and check that you have the latest version. If the error continues, please email us. Deleting the app also deletes your photos and records, so please contact us before you delete it.
 
 **Q4. Can I reset my data?**
 
