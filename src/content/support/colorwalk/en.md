@@ -33,7 +33,7 @@ If you have any questions or encounter errors while using the app, please refer 
 
 **Q4. Can I reset my data?**
 
-> You can delete data directly through App Settings > Data Management > "All Data" option. When deleted, all data will be permanently removed immediately.
+> You can delete your data in the app under Settings > Data Management > "Delete All Data". When deleted, all data will be permanently removed immediately.
 
 ---
 
@@ -52,7 +52,6 @@ For detailed information on the collection, use, storage, and destruction of per
 - **App Name:** ColorWalk
 - **Developer:** smulsmul
 - **Email:** [smulsmul2020@gmail.com](mailto:smulsmul2020@gmail.com)
-- **Version:** 1.1.0
 - **Distribution Platform:** Apple App Store / Google Play Store
 
 ---
