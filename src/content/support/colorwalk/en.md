@@ -1,5 +1,5 @@
 ---
-lastUpdated: 2026-12-26
+lastUpdated: 2026-12-27
 ---
 
 Hello 👋
@@ -29,7 +29,7 @@ If you have any questions or encounter errors while using the app, please refer 
 
 **Q3. I'm experiencing an error.**
 
-> Please reinstall the app. If the error persists, please contact us via the support email.
+> Please fully close and reopen the app, and check that you have the latest version. Deleting the app also deletes your photos and records, so please email us before you delete it.
 
 **Q4. Can I reset my data?**
 
