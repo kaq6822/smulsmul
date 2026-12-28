@@ -2,8 +2,8 @@
 title: Privacy Policy
 type: privacy
 status: published
-effectiveDate: 2026-12-25
-lastUpdated: 2026-12-25
+effectiveDate: 2026-12-28
+lastUpdated: 2026-12-28
 ---
 
 **smulsmul** (스물스물, Representative: Beomjun Kang, Business Registration No. 815-31-01725, the “Operator”) handles personal data in the **PERSOWITH (페르소윗)** app and website under the Korean Personal Information Protection Act (PIPA) as follows.
@@ -13,6 +13,7 @@ lastUpdated: 2026-12-25
 - Answers to a test you take before signing up are not stored on our servers.
 - Your answers to individual questions are never sent to friends or to AI.
 - When you become friends, you can see each other's character, trait graph and chemistry. You can turn this off in Settings.
+- If you describe a friend, that friend can use a reveal ticket to see your nickname and result. We tell you before you answer.
 - We use no advertising or tracking tools and never sell personal data.
 - You can delete your account immediately at any time, in the app or on the web.
 
@@ -24,7 +25,8 @@ lastUpdated: 2026-12-25
 | Sign-up | Nickname, birth date, consent items, versions and times, automatically generated ID | Sign-up, age check, consent records | Contract, consent |
 | Personality tests | Answers to each question, time taken, trait scores, character, test version | Calculating results and chemistry, checking test quality | Separate consent |
 | Friends and play | Friendships and relationship type, invite links, block list, visibility settings, balance game answers | Chemistry, rankings, comparing choices with friends | Contract |
-| AI reports (optional) | Trait scores, character, chemistry score, chosen situation, the resulting report | Writing AI reports and showing them again | Separate consent |
+| How friends see you | Trait scores from your answers about a friend, time taken, who described whom, reveal records. **Your choice on each question is not stored** | Showing how friends see a person, improving scoring | Contract |
+| AI reports (optional) | Trait scores, the average of how friends see you, character, chemistry score, chosen situation, the resulting report | Writing AI reports and showing them again | Separate consent |
 | Payments | Store, product ID, transaction ID, amount and currency, payment and refund times. **We never receive card numbers or other payment details** | Providing tickets, refunds, disputes | Contract, legal obligation |
 | Reports and enquiries | Reported user and reason, text you write, your email and message | Handling reports, support | Contract, legitimate interest |
 | Connection data | IP address, access time, device and browser information, error records. For request limits we use a hash that changes daily instead of the IP address | Providing the Service, security, preventing abuse | Legitimate interest |
@@ -47,9 +49,11 @@ Before you sign up, answers are sent to the server only to be scored and are not
 | Trait graph | Friends | Settings → show trait graph to friends |
 | Chemistry score and description | The two of you | Settings → show chemistry, remove friend, block |
 | Balance game answer | Friends who answered that day | Do not answer |
+| Your result about a friend | That friend. At first it is included only in the number of friends and their average. **If that friend uses a reveal ticket, they see your nickname and the character and trait graph you gave them** | Do not describe friends, or delete your result |
+| Friends' results about you | You, and each friend for their own result only | Settings → turn off friends describing me |
 | Answers to individual questions | **No one** | |
 
-A relationship report created by a friend may contain descriptions based on your scores and character. If you turn chemistry off, new ones cannot be created.
+A relationship report created by a friend may contain descriptions based on your scores and character. If you turn chemistry off, new ones cannot be created. Your result about a friend may be averaged with other friends' results and used in that friend's personal report, without saying who described them. Removing or blocking a friend deletes the results you made about each other.
 
 ## 4. Retention and deletion
 
@@ -74,7 +78,7 @@ We use the following companies to provide the Service. The database runs on serv
 | **Supabase Pte. Ltd.** (privacy@supabase.com) | Storage: Republic of Korea. Support: Singapore, United States and others | All data in Section 1 except email enquiries | Database, sign-in, server operation | Encrypted transfer when you use the Service | As in Section 4 |
 | **Cloudflare, Inc.** (privacyquestions@cloudflare.com) | United States | IP address, access logs | Serving web pages | Encrypted transfer when you visit the website | Until the contract ends. Access logs are kept only for a limited period under Cloudflare’s policy |
 | **RevenueCat, Inc.** (compliance@revenuecat.com) | United States | Random user ID, transaction ID and product, payment and refund times and amounts, device and app version | Verifying store payments | Encrypted transfer when you open the purchase screen or pay | Until the service ends or deletion is requested |
-| **OpenAI OpCo, LLC** (privacy@openai.com) | United States | Trait scores, character, relationship type, chemistry score, chosen situation. **Nicknames, user IDs and individual answers are not sent** | Writing AI reports | Encrypted transfer when a **consenting user** creates an AI report | Storage is turned off in our requests. Abuse-monitoring logs up to 30 days |
+| **OpenAI OpCo, LLC** (privacy@openai.com) | United States | Trait scores, character, relationship type, chemistry score, chosen situation, average trait scores of how friends see you (**only results from friends who agreed to AI use**). **Nicknames, user IDs and individual answers are not sent** | Writing AI reports | Encrypted transfer when a **consenting user** creates an AI report | Storage is turned off in our requests. Abuse-monitoring logs up to 30 days |
 
 - Transfers to Supabase, Cloudflare and RevenueCat are processing and storage necessary to perform the contract (PIPA Art. 28-8(1)3). If you do not want them, you may choose not to sign up or delete your account, in which case you cannot use the Service. Nothing is sent to RevenueCat unless you open the purchase screen.
 - **We ask for separate consent for transfers to OpenAI.** You can decline at sign-up or turn it off under **My → Settings**. Only AI reports become unavailable, and your scores are not sent for relationship reports created by friends either.
