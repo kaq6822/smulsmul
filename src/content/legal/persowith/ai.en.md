@@ -2,8 +2,8 @@
 title: Generative AI Notice
 type: ai
 status: published
-effectiveDate: 2026-12-24
-lastUpdated: 2026-12-24
+effectiveDate: 2026-12-28
+lastUpdated: 2026-12-28
 ---
 
 **AI reports** in PERSOWITH are written by generative artificial intelligence. Characters, trait scores, chemistry scores and rankings, and the balance game are calculated with fixed rules and do not use generative AI. AI never changes your scores.
@@ -17,8 +17,9 @@ Only if you agree, we send the following to OpenAI (United States) when you crea
 | Your trait scores and character | Nickname, email, birth date, user ID |
 | For relationship reports: your friend's trait scores and character, relationship type and chemistry score | Answers to individual questions |
 | The situation you chose (general, love, travel, conflict) | Contacts, location, payment information |
+| For personal reports: the average trait scores and character of how friends see you | Who or how many friends described you, and each friend's own result |
 
-- Your friend's information is sent **only if your friend has also agreed to AI use**. Otherwise the report uses fixed wording and no ticket is used.
+- Your friend's information is sent **only if your friend has also agreed to AI use**. Otherwise the report uses fixed wording and no ticket is used. The average of how friends see you is also calculated only from friends who agreed to AI use, and is sent only when there are at least two of them.
 - We send requests with response storage turned off. OpenAI may keep logs for up to 30 days to monitor abuse and by default does not use API data to train its models.
 - Users under 19 must confirm a guardian's consent before using AI.
 - You can turn consent off at any time under **My → Settings**. Everything except AI reports works without it.
