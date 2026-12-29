@@ -120,7 +120,7 @@ Contact the Operator first to seek resolution; consumer, content, and privacy me
 - Business Registration No.: **815-31-01725**
 - Contact: **smulsmul2020@gmail.com**
 
-**Changes effective 29 December 2026:** the technical ceiling changes from 400 to 100 AI requests per account per day (section 8). Malkko has not officially launched and has no paying users, so this takes effect on the day it is published.
+**Changes effective 29 December 2026:** the technical ceiling changes from 400 to 100 AI requests per account per day (section 8). There are currently no paid subscribers, so this takes effect on the day it is published.
 
 **Changes effective 9 December 2026:** the eligible age is now 14 or older, with rules for purchases by minors. Changes to the Service and infrastructure (section 4), use of your input and statistics (section 6), prohibited conduct (section 7), maintenance and server changes (section 9), inactive accounts (section 11), limitation of liability (section 12), notices (section 13), and the procedure for changing the Terms (section 14) have been revised.
 

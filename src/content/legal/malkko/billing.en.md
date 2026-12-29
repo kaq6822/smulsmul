@@ -115,7 +115,7 @@ Provide only necessary details, such as your username, payment channel, order nu
 - Consumer advice: [1372 Consumer Counseling Center](https://www.ccn.go.kr)
 - Content mediation: [Content Dispute Resolution Committee](https://www.kcdrc.kr)
 
-**Changes effective 29 December 2026:** the technical ceiling changes from 400 to 100 AI requests per account per day, and "unlimited" is removed from the feature list (Product, section 4). Malkko has not officially launched and has no paying users, so this takes effect on the day it is published.
+**Changes effective 29 December 2026:** the technical ceiling changes from 400 to 100 AI requests per account per day, and "unlimited" is removed from the feature list (Product, section 4). There are currently no paid subscribers, so this takes effect on the day it is published.
 
 **Changes effective 9 December 2026:** added rules on purchases by minors (section 1) and on changes to products and prices (section 2).
 

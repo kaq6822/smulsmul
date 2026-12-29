@@ -94,7 +94,7 @@ Automatic export is not currently implemented. Before closure, the Operator must
 - Operator: **smulsmul / Beomjun Kang / Business Registration No. 815-31-01725**
 - Outage, security, account, and settlement contact: **smulsmul2020@gmail.com**
 
-**Changes effective 29 December 2026:** the common limit changes from 400 to 100 AI requests per account per day (section 2). Malkko has not officially launched and has no paying users, so this takes effect on the day it is published.
+**Changes effective 29 December 2026:** the common limit changes from 400 to 100 AI requests per account per day (section 2). There are currently no paid subscribers, so this takes effect on the day it is published.
 
 **Changes effective 9 December 2026:** reflects public sign-up and paid subscriptions, and revises the rules on server and provider changes (sections 1 and 3) and usage-limit adjustments (section 2).
 
