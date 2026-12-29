@@ -37,15 +37,15 @@ If you have any questions or encounter errors while using the app, please refer 
 
 **Q5. Can I turn photo locations on or off?**
 
-> Yes. You can change this anytime in the app under Settings > Location > "Save photo locations". It is off by default. While it is on, the locations of photos you add are stored on your device, and you can see them under "Map" in the album. For photos chosen from your gallery, a location is saved only if the file still contains one.
+> Yes. You can change this anytime in the app under Settings > Location > "Save photo locations". It is off by default. While it is on, the locations of photos you add are stored on your device, and you can see them under "Map" in the album. For photos chosen from your gallery, a location is saved only if the file still contains one. On Android, the location may be removed when you choose a photo, so it may not be saved.
 
 **Q6. Can I delete only the saved locations?**
 
 > Yes. Settings > Location > "Delete all saved locations" removes locations and routes but keeps your photos. This option appears when there are saved locations. To remove the location of a single photo, use "Remove location" on the photo's detail screen. Turning off "Save photo locations" does not delete locations that are already saved.
 
-**Q7. Can I see photos I have already taken on the map?**
+**Q7. Can I see photos I already added to the app on the map?**
 
-> If you use Google Timeline, the app can find locations for photos taken while your timeline was being recorded. First export your timeline file as described below, then choose it in the app under Settings > Location > "Import Google Timeline". The file is read only on your device.
+> If you use Google Timeline, the app can find locations for photos in ColorWalk that don't have one, as long as they were taken while your timeline was being recorded. First export your timeline file as described below, then choose it in the app under Settings > Location > "Import Google Timeline". The file is read only on your device.
 >
 > - **Android:** Export it from your device's Settings > Location > Location services > Timeline
 > - **iPhone:** Use "Export Timeline data" in the Google Maps app settings
