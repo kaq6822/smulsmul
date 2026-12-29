@@ -2,8 +2,8 @@
 title: Paid Service & Billing Terms
 type: billing
 status: published
-effectiveDate: 2026-12-09
-lastUpdated: 2026-12-02
+effectiveDate: 2026-12-29
+lastUpdated: 2026-12-29
 ---
 
 These terms apply to purchases of paid **Malkko** products from **smulsmul**, represented by Beomjun Kang, Business Registration No. 815-31-01725.
@@ -16,12 +16,12 @@ These terms apply to purchases of paid **Malkko** products from **smulsmul**, re
 | Type | One-month auto-renewing subscription |
 | Sales channels | Google Play (Android), App Store (iOS). No web payments |
 | Price | The store price shown at purchase (tax included) |
-| Features | Unlimited personalised lessons, AI tutor conversations, free conversation with summaries, repeat assessments |
+| Features | Personalised lessons, AI tutor conversations, free conversation with summaries, repeat assessments |
 | Free account | One level assessment, one personalised trial lesson |
 | Payment and renewal | Charged to the store account when the purchase is confirmed; renews on the same terms unless cancelled at least 24 hours before the current period ends |
 | Cancellation and refunds | Store subscription management (cancellation), the store refund process, or the contact below |
 
-Technical ceilings in the Terms of Service, such as 400 AI requests per account per day, and short-term request limits still apply during a subscription.
+Technical ceilings in the Terms of Service, such as 100 AI requests per account per day, and short-term request limits still apply during a subscription.
 
 ## 1. Before purchase
 
@@ -58,7 +58,7 @@ Uncertain payment status must be checked to prevent duplicate charges. Payment r
 
 The default is to deduct paid allowance only for a **successfully generated result delivered to the user**. Errors, timeouts, duplicate processing, internal retries, and undelivered results must not create duplicate deductions. Incorrect deductions are restored. Product-specific units must be stated before purchase.
 
-The daily ceiling of 400 AI requests per account is a technical limit. Paid allowance and deduction rules are shown at checkout.
+The daily ceiling of 100 AI requests per account is a technical limit. Paid allowance and deduction rules are shown at checkout.
 
 At a limit, the user is shown the reset time or an optional purchase route. No excess charge is made without separate consent. Short-term security limits are distinct from total purchased allowance. If Operator-side limits make that allowance materially unusable, appropriate extension or refund arrangements apply.
 
@@ -114,6 +114,8 @@ Provide only necessary details, such as your username, payment channel, order nu
 - Billing and refund contact: **smulsmul2020@gmail.com**
 - Consumer advice: [1372 Consumer Counseling Center](https://www.ccn.go.kr)
 - Content mediation: [Content Dispute Resolution Committee](https://www.kcdrc.kr)
+
+**Changes effective 29 December 2026:** the technical ceiling changes from 400 to 100 AI requests per account per day, and "unlimited" is removed from the feature list (Product, section 4). There are currently no paid subscribers, so this takes effect on the day it is published.
 
 **Changes effective 9 December 2026:** added rules on purchases by minors (section 1) and on changes to products and prices (section 2).
 

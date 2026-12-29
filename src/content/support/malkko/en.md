@@ -1,5 +1,5 @@
 ---
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-29
 ---
 
 ## Sign-up and access
@@ -36,7 +36,7 @@ After proportionate ownership checks, the Operator provides the result or any la
 
 ## Limits and AI results
 
-The current technical ceiling is 400 AI requests per account per day, resetting at 9:00 a.m. Korea Standard Time. Short-term feature limits also apply. This is not a paid allowance, and some errors and retries may count.
+The current technical ceiling is 100 AI requests per account per day, resetting at 9:00 a.m. Korea Standard Time. Short-term feature limits also apply. This is not a paid allowance, and some errors and retries may count.
 
 AI assessments and corrections are practice aids rather than official exam results. Free conversation uses text, and you can play English replies aloud using your device’s speech features. To ask for a feedback review, share the relevant screen and only the minimum necessary context.
 

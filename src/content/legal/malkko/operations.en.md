@@ -2,8 +2,8 @@
 title: Service Operations & Outage Policy
 type: operations
 status: published
-effectiveDate: 2026-12-09
-lastUpdated: 2026-12-02
+effectiveDate: 2026-12-29
+lastUpdated: 2026-12-29
 ---
 
 This policy describes usage limits, maintenance and server changes, outages, attacks, and closure for **Malkko**, provided by **smulsmul**. The Privacy Policy and applicable law also govern privacy incidents. Paid-service provisions apply to buyers of paid products such as Malkko Premium.
@@ -17,7 +17,7 @@ This policy describes usage limits, maintenance and server changes, outages, att
 
 ## 2. Usage limits
 
-Malkko applies a common limit set by the Operator, currently **400 AI requests per account per day**, resetting at **9:00 a.m. Korea Standard Time**, alongside short-term limits by feature. Request counts can differ from delivered results and include some failures and retries.
+Malkko applies a common limit set by the Operator, currently **100 AI requests per account per day**, resetting at **9:00 a.m. Korea Standard Time**, alongside short-term limits by feature. Request counts can differ from delivered results and include some failures and retries.
 
 You may need to retry later after a limit or during a processing queue. Automated attempts to evade limits are prohibited. This limit protects the service and is not a paid allowance.
 
@@ -93,6 +93,8 @@ Automatic export is not currently implemented. Before closure, the Operator must
 
 - Operator: **smulsmul / Beomjun Kang / Business Registration No. 815-31-01725**
 - Outage, security, account, and settlement contact: **smulsmul2020@gmail.com**
+
+**Changes effective 29 December 2026:** the common limit changes from 400 to 100 AI requests per account per day (section 2). There are currently no paid subscribers, so this takes effect on the day it is published.
 
 **Changes effective 9 December 2026:** reflects public sign-up and paid subscriptions, and revises the rules on server and provider changes (sections 1 and 3) and usage-limit adjustments (section 2).
 
