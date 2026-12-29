@@ -2,8 +2,8 @@
 title: Terms of Service
 type: terms
 status: published
-effectiveDate: 2026-12-09
-lastUpdated: 2026-12-02
+effectiveDate: 2026-12-29
+lastUpdated: 2026-12-29
 ---
 
 These terms govern **Malkko** and all related websites, apps, and servers (the “Service”) provided by **smulsmul**, represented by Beomjun Kang, Business Registration No. 815-31-01725 (“Operator”), and set out the rights and obligations of the Operator and users. Contact: **smulsmul2020@gmail.com**.
@@ -73,7 +73,7 @@ Report security issues without exploiting them. Legitimate bug reports and consu
 ## 8. Free scope, usage, and restrictions
 
 1. The app shows the free scope and which features need a subscription or separate access; the Operator may change them under section 4. An assessment or trial exercise in progress can always be finished.
-2. The Service applies technical usage ceilings set by the Operator (currently **400 AI requests per account per day**, resetting at 9:00 a.m. Korea Standard Time) and short-term limits by feature. These protect the Service and are not a paid allowance or billing rule. Changes follow section 4.
+2. The Service applies technical usage ceilings set by the Operator (currently **100 AI requests per account per day**, resetting at 9:00 a.m. Korea Standard Time) and short-term limits by feature. These protect the Service and are not a paid allowance or billing rule. Changes follow section 4.
 3. The Operator may restrict use by warning, limiting features, suspending, or terminating the agreement for violations of section 7, security threats, or an objectively necessary protective measure. Normally the reason, scope, duration, and appeal process are given in advance; in urgent cases action comes first and notice follows without delay.
 4. Appeals may be sent by email; the Operator reviews the evidence and responds within a reasonable period.
 
@@ -119,6 +119,8 @@ Contact the Operator first to seek resolution; consumer, content, and privacy me
 - Operator: **smulsmul / Beomjun Kang**
 - Business Registration No.: **815-31-01725**
 - Contact: **smulsmul2020@gmail.com**
+
+**Changes effective 29 December 2026:** the technical ceiling changes from 400 to 100 AI requests per account per day (section 8). Malkko has not officially launched and has no paying users, so this takes effect on the day it is published.
 
 **Changes effective 9 December 2026:** the eligible age is now 14 or older, with rules for purchases by minors. Changes to the Service and infrastructure (section 4), use of your input and statistics (section 6), prohibited conduct (section 7), maintenance and server changes (section 9), inactive accounts (section 11), limitation of liability (section 12), notices (section 13), and the procedure for changing the Terms (section 14) have been revised.
 
