@@ -48,6 +48,6 @@ features:
 ## Before you start
 
 - PERSOWITH is **entertainment**, not a psychological diagnosis or medical service. Chemistry scores do not predict real relationships.
-- Friends can see each other's character, trait graph and chemistry. You can turn this off in Settings, and no one can see your answers to individual questions.
+- Friends can see each other's character, trait graph and chemistry. You can turn this off in Settings, and no one can see your answers to individual personality test questions. Answers in Guess Each Other are shown to the two of you only after both have guessed.
 - AI reports are written by **generative AI**. Scores and characters are sent to an external AI (OpenAI) only if you agree. Nicknames and individual answers are not sent.
 - Tests and chemistry are free. The first AI report is free, and you can buy tickets for more in the app. There are no automatic payments.

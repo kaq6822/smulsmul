@@ -2,8 +2,8 @@
 title: Privacy Policy
 type: privacy
 status: published
-effectiveDate: 2026-12-28
-lastUpdated: 2026-12-28
+effectiveDate: 2026-12-30
+lastUpdated: 2026-12-30
 ---
 
 **smulsmul** (스물스물, Representative: Beomjun Kang, Business Registration No. 815-31-01725, the “Operator”) handles personal data in the **PERSOWITH (페르소윗)** app and website under the Korean Personal Information Protection Act (PIPA) as follows.
@@ -11,9 +11,10 @@ lastUpdated: 2026-12-28
 **At a glance**
 
 - Answers to a test you take before signing up are not stored on our servers.
-- Your answers to individual questions are never sent to friends or to AI.
+- Your answers to individual personality test questions are never sent to friends or to AI.
 - When you become friends, you can see each other's character, trait graph and chemistry. You can turn this off in Settings.
 - If you describe a friend, that friend can use a reveal ticket to see your nickname and result. We tell you before you answer.
+- In Guess Each Other (서로 맞히기), your answers and guesses are shown question by question to the two of you, **only after both of you have guessed**. We tell you before you start.
 - We use no advertising or tracking tools and never sell personal data.
 - You can delete your account immediately at any time, in the app or on the web.
 
@@ -26,6 +27,7 @@ lastUpdated: 2026-12-28
 | Personality tests | Answers to each question, time taken, trait scores, character, test version | Calculating results and chemistry, checking test quality | Separate consent |
 | Friends and play | Friendships and relationship type, invite links, block list, visibility settings, balance game answers | Chemistry, rankings, comparing choices with friends | Contract |
 | How friends see you | Trait scores from your answers about a friend, time taken, who described whom, reveal records. **Your choice on each question is not stored** | Showing how friends see a person, improving scoring | Contract |
+| Guess Each Other | Your own answers to situation questions, your guesses of a friend's answers, who guessed about whom, question version, time saved | Comparing and showing each other's answers and guesses | Contract |
 | AI reports (optional) | Trait scores, the average of how friends see you, character, chemistry score, chosen situation, the resulting report | Writing AI reports and showing them again | Separate consent |
 | Payments | Store, product ID, transaction ID, amount and currency, payment and refund times. **We never receive card numbers or other payment details** | Providing tickets, refunds, disputes | Contract, legal obligation |
 | Reports and enquiries | Reported user and reason, text you write, your email and message | Handling reports, support | Contract, legitimate interest |
@@ -50,16 +52,19 @@ Before you sign up, answers are sent to the server only to be scored and are not
 | Chemistry score and description | The two of you | Settings → show chemistry, remove friend, block |
 | Balance game answer | Friends who answered that day | Do not answer |
 | Your result about a friend | That friend. At first it is included only in the number of friends and their average. **If that friend uses a reveal ticket, they see your nickname and the character and trait graph you gave them** | Do not describe friends, or delete your result |
-| Friends' results about you | You, and each friend for their own result only | Settings → turn off friends describing me |
-| Answers to individual questions | **No one** | |
+| Friends' results about you | You, and each friend for their own result only | Settings → turn off friends describing and guessing me |
+| Answers and guesses in Guess Each Other | The two of you, **once both have guessed**. If only one has guessed, the other sees only that a guess was made | Do not guess, delete your guesses on the result screen, or Settings → turn off friends describing and guessing me |
+| Answers to individual personality test questions | **No one** | |
 
-A relationship report created by a friend may contain descriptions based on your scores and character. If you turn chemistry off, new ones cannot be created. Your result about a friend may be averaged with other friends' results and used in that friend's personal report, without saying who described them. Removing or blocking a friend deletes the results you made about each other.
+A relationship report created by a friend may contain descriptions based on your scores and character. If you turn chemistry off, new ones cannot be created. Your result about a friend may be averaged with other friends' results and used in that friend's personal report, without saying who described them. Removing or blocking a friend deletes the results you made about each other and your guesses in Guess Each Other.
+
+Your own answers in Guess Each Other are saved once and reused with other friends. If you change them, results that are already open show the new answers. If you delete your guesses or turn the setting off, neither of you can see the result. Your own answers are still kept until you delete your account; to have them deleted earlier, use the contact in Section 7. Answers and guesses in Guess Each Other are not sent to AI.
 
 ## 4. Retention and deletion
 
 | Data | Retention |
 |---|---|
-| Account, tests, friends, play, reports, tickets | Until you delete your account. **Deleted immediately on account deletion** |
+| Account, tests, friends, play, Guess Each Other, reports, tickets | Until you delete your account. **Deleted immediately on account deletion** |
 | Payment and refund records | 5 years (Enforcement Decree of the E-Commerce Act, Art. 6). After account deletion they are kept separately, for this purpose only |
 | Complaint, dispute and user-report records | 3 years, unlinked from the accounts of people who have left |
 | Email enquiries | 1 year after they are resolved, or 3 years for consumer complaints |
@@ -114,7 +119,7 @@ Children under 14 cannot sign up. If the birth date entered shows an age under 1
 
 - We encrypt data in transit and use a database service that encrypts stored data.
 - The app and website cannot access the database directly. The server checks permissions on every request, and automated tests verify this.
-- Answers to individual questions are kept separate from friend and AI features.
+- Answers to individual personality test questions are kept separate from friend and AI features.
 - Administrative access is limited to those who need it, and request rates are limited.
 - Answers and request contents are not written to server logs.
 
