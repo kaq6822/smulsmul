@@ -1,0 +1,23 @@
+---
+import { withBase } from '../lib/i18n';
+
+interface Props {
+  screen: { src: string; alt: string };
+  /** 보여 줄 화면 비율 (Tailwind aspect 클래스). 아래쪽은 잘린다. */
+  aspect?: string;
+  eager?: boolean;
+}
+
+const { screen, aspect = 'aspect-[10/17]', eager = false } = Astro.props;
+---
+
+<div class="rounded-t-[2.4rem] bg-[#1d221f] px-1.5 pt-1.5">
+  <div class:list={['overflow-hidden rounded-t-[2.05rem]', aspect]}>
+    <img
+      src={withBase(screen.src)}
+      alt={screen.alt}
+      class="w-full"
+      loading={eager ? 'eager' : 'lazy'}
+    />
+  </div>
+</div>

@@ -1,40 +1,45 @@
 ---
 name: Malkko
 tagline: A little English, in your own words, every day
+lead: "Practise turning your own ideas into English, beyond recognising familiar answers."
 icon: /images/malkko/icon.png
+heroScreens:
+  - src: /images/malkko/screens-ko/opic.webp
+    alt: "OPIc mock exam setup with background topics (Korean)"
+  - src: /images/malkko/screens-ko/home.webp
+    alt: "Home screen with today's lesson (Korean)"
+  - src: /images/malkko/screens-ko/vocab-study.webp
+    alt: "Vocabulary screen introducing a new word (Korean)"
 supportEmail: smulsmul2020@gmail.com
-status: released
-availabilityNote: Sign up with a Google or Apple account and try a level assessment and a trial lesson for free.
+status: preview
+availabilityNote: "We are preparing to launch. After launch, you can sign up with a Google or Apple account and try a level assessment and a trial lesson for free. Screens are shown in Korean."
 order: 5
 themeColor: '#FF7A2F'
-featureGraphic:
-  src: /images/malkko/feature-graphic.png
-  alt: Malkko English practice with Komi, an AI tutor, and OPIc free conversation
-screenshots:
-  - src: /images/malkko/phone-01-home.png
-    alt: Today tab showing the daily lesson and study streak
-  - src: /images/malkko/phone-02-learn.png
-    alt: Learn tab showing the personalised learning path and unit progress
-  - src: /images/malkko/phone-03-talk.png
-    alt: OPIc free conversation about weekend routines
 features:
   - title: Start with your own answers
     description: See what you can recognise and what you can express in English, then share your result as a level poster.
-  - title: One sentence at a time
-    description: Write first, use a short hint to try again, and apply the pattern to a different subject or situation.
+    screen:
+      src: /images/malkko/screens-ko/diag-result.webp
+      alt: "Assessment result with English level, strengths, and points to practise (Korean)"
   - title: A path shaped by your practice
     description: Move through practice, review, and unfamiliar situations using your assessment and learning history.
-  - title: Recall what you have learned
-    description: Keep useful expressions and recurring mistakes in memory cards, then try them again later.
+    screen:
+      src: /images/malkko/screens-ko/learn.webp
+      alt: "Learning path with personalised units and progress (Korean)"
   - title: Keep a conversation going
     description: Type your answers on everyday and OPIc topics, get corrections and follow-up questions, and play English replies aloud when you want.
+    screen:
+      src: /images/malkko/screens-ko/talk.webp
+      alt: "Free conversation about movies with a correction (Korean)"
+  - title: One sentence at a time
+    description: Write first, use a short hint to try again, and apply the pattern to a different subject or situation.
+  - title: Recall what you have learned
+    description: Keep useful expressions and recurring mistakes in memory cards, then try them again later.
   - title: OPIc mock exam
     description: Listen and respond to 12 or 15 questions in 40 minutes. AI reviews your submitted answer text and gives an estimated level and feedback for your next practice.
   - title: Continue your progress
     description: Revisit assessments, learning progress, saved words, and conversations in your account.
 ---
-
-**Malkko** is a personal English learning service built around sentences you create yourself. Practise turning your own ideas into English, beyond recognising familiar answers.
 
 ## Make a sentence. Try it in a new situation.
 
