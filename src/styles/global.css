@@ -12,8 +12,8 @@ html {
   scroll-behavior: smooth;
 }
 
-/* 한국어가 단어 중간에서 줄바꿈되지 않게 한다. */
-:lang(ko) {
+/* 한국어가 단어 중간에서 줄바꿈되지 않게 한다. 하위 요소가 덮어쓸 수 있게 html에만 지정한다. */
+html:lang(ko) {
   word-break: keep-all;
   overflow-wrap: break-word;
 }

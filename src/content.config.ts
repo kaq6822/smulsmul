@@ -1,7 +1,7 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
-// 문구를 합성하지 않은 앱 화면 원본 (세로 9:16 이상으로 긴 비율)
+// 문구를 합성하지 않은 앱 화면 원본 (폭 720px, 높이 1224px 이상)
 const screen = z.object({ src: z.string(), alt: z.string() }).strict();
 const hexColor = z.string().regex(/^#[0-9a-fA-F]{6}$/);
 
@@ -58,6 +58,8 @@ const apps = defineCollection({
         ctx.addIssue({ code: z.ZodIssueCode.custom, message });
       if (screens !== 0 && screens !== 3)
         fail(`화면(screen)이 있는 기능은 0개 또는 3개여야 합니다. 현재 ${screens}개입니다.`);
+      if (app.status !== 'released' && (app.playStoreUrl || app.appStoreUrl))
+        fail('스토어 링크는 출시 앱에만 넣습니다. 공개됐다면 status를 released로 바꾸세요.');
       if (app.status === 'released') {
         if (!app.playStoreUrl && !app.appStoreUrl)
           fail('출시 앱에는 playStoreUrl 또는 appStoreUrl이 필요합니다. 공개 전이면 status를 preview로 두세요.');

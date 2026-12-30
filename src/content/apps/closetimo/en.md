@@ -32,11 +32,11 @@ features:
       src: /images/closetimo/screens-ko/laundry.webp
       alt: "Laundry basket screen grouping clothes by color and care method (Korean)"
   - title: Only the reminders you want
-    description: Get notified about laundry, your weekly wear log, and clothes you haven't worn in a while, at the time you choose.
+    description: Get notified about laundry, your weekly wear log, and clothes you haven't worn in a while, at the time you choose. Reminders are scheduled only on your device, and each type can be turned on or off.
   - title: Stored only on your device
     description: There is no account to create, and your clothing details and photos stay on your device. The core features work offline.
   - title: An archive that keeps your history
     description: Set aside out-of-season items without losing their records, and restore them any time.
   - title: Backup in a single file
-    description: Save items, photos, and history as one file and move them to a new device. You choose where to keep it.
+    description: Save items, photos, and history as one file and move them to a new device. A backup is created only when you start one, and you choose where to keep it.
 ---
