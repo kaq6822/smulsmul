@@ -25,14 +25,14 @@ smulsmul 모바일 앱들의 랜딩 페이지, 개인정보처리방침, 지원 
 
 ## 새 앱 추가 방법
 
-1. `src/content/apps/<slug>/ko.md`, `en.md` 작성 (frontmatter는 기존 앱 참고)
+1. `src/content/apps/<slug>/ko.md`, `en.md` 작성 (작성 규칙은 [AGENTS.md](AGENTS.md)의 "앱 소개 페이지 디자인" 참고)
 2. `src/content/legal/<slug>/privacy.ko.md`, `privacy.en.md`, `terms.ko.md`, `terms.en.md` 작성
-3. 아이콘·스크린샷을 `public/images/<slug>/`에 추가
+3. 아이콘은 `public/images/<slug>/`, 앱 화면은 `public/images/<slug>/screens-ko/`, `screens-en/`에 추가
 4. push → 자동 배포
 
 준비 중인 앱은 frontmatter에 `status: coming-soon`으로 두면 홈 카드에만 표시되고 서브 페이지는 생성되지 않습니다.
 
-소개·정책을 먼저 공개할 앱은 `status: preview`를 사용합니다. 홈 카드와 소개 페이지에 출시 준비 상태가 표시되며 법적 문서와 지원 페이지도 생성됩니다. 실제 스토어 URL이 없는 경우 다운로드 버튼은 표시하지 않습니다. `availabilityNote`로 현재 이용 가능 범위를 안내할 수 있습니다.
+소개·정책을 먼저 공개할 앱은 `status: preview`를 사용합니다. 홈 카드와 소개 페이지에 출시 준비 상태가 표시되며 법적 문서와 지원 페이지도 생성됩니다. 다운로드 버튼 대신 출시 문의 버튼이 표시됩니다. 공개 스토어에서 받을 수 있게 되면 스토어 URL을 넣고 `status: released`로 바꿉니다. `availabilityNote`로 현재 이용 가능 범위를 안내할 수 있습니다.
 
 법적 문서의 `status: draft`는 시행 전 초안 안내를 표시하며 `effectiveDate`를 요구하지 않습니다. 정식 시행 시 실제 운영과 문구를 대조한 뒤 `status: published`와 확정된 `effectiveDate`를 설정합니다. 기존 문서는 기본적으로 `published`이며 시행일이 필수입니다.
 

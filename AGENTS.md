@@ -15,14 +15,29 @@ Astro v5 + Tailwind CSS v4(vite 플러그인), 정적 빌드, 한국어 기본 +
 
 ## 구조
 
-- `src/content/apps/<slug>/{ko,en}.md` — 앱 메타데이터(frontmatter) + 랜딩 본문. `status: coming-soon`이면 홈 카드만 생성됨. `preview`는 출시 준비 표시와 소개·정책·지원 페이지를 생성하고, `released`는 출시된 앱에 사용.
+- `src/content/apps/<slug>/{ko,en}.md` — 앱 메타데이터(frontmatter) + 랜딩 본문. `status`는 필수. `coming-soon`은 홈 카드만, `preview`는 출시 준비 표시와 소개·정책·지원 페이지를 생성하고, `released`는 공개 스토어에서 받을 수 있는 앱에만 사용.
 - `src/content/legal/<slug>/{privacy,terms,ai,billing,operations}.{ko,en}.md` — 법적 문서. ai·billing·operations는 선택 사항. `status: draft`는 미시행 초안 표시, `published`(기본값)는 시행일 필수. id에 점(`.`)을 유지하기 위해 `content.config.ts`의 glob 로더에 커스텀 `generateId`가 있음 — 제거 금지.
 - `src/pages/` 라우트는 얇은 래퍼이고 실제 화면은 `src/layouts/`(AppLanding, LegalPage, SupportPage, HomePage), 경로 생성은 `src/lib/routes.ts`.
-- 앱 이미지는 `public/images/<slug>/`.
+- 앱 이미지는 `public/images/<slug>/`, 소개 페이지용 앱 화면은 그 아래 `screens-ko/`, `screens-en/`.
+
+## 앱 소개 페이지 디자인
+
+모든 앱은 `src/layouts/AppLanding.astro` 하나를 함께 쓴다. 앱마다 다른 레이아웃이나 전용 CSS를 만들지 않고, 디자인을 바꿀 때는 공통 템플릿을 고쳐 모든 앱에 적용한다.
+
+- **순서 고정:** 큰 문구·다운로드 → 소개 영상(없으면 앱 화면 3장) → 화면이 있는 주요 기능 3개 → 나머지 기능 → 본문(이용 흐름·이용 전 안내) → 다운로드 → 정책·지원 링크.
+- **문구:** `headline`은 앱이 해 주는 일을 짧게 쓴다(없으면 `tagline` 사용). `lead`는 어떤 앱인지 알려 주는 한 문장. 기능 설명은 두 문장 이내.
+- **이미지:** 문구나 배경을 합성한 스토어 이미지가 아니라 **앱 화면 원본**을 쓴다. 세로 9:16 이상, 폭 720px WebP. 기기 테두리는 템플릿이 그린다. 그래픽 이미지(feature graphic)는 쓰지 않는다.
+- **기능 화면:** `features` 중 정확히 3개에 `screen`을 넣는다. 화면이 아직 없는 `preview` 앱은 하나도 넣지 않으면 글만 있는 형태로 나온다.
+- **첫 화면:** 영상이 있으면 `video`(YouTube ID, 표지 이미지, 길이)를 쓴다. 없으면 `heroScreens` 3장(왼쪽·가운데·오른쪽)을 쓰며, 기능 화면과 겹치지 않는 화면을 우선한다. 생략하면 기능 화면을 다시 쓴다.
+- **색:** `themeColor`만 정하면 배경·글자·버튼 색은 `src/lib/color.ts`가 대비 4.5:1 이상으로 정한다. 글자색을 직접 지정하지 않는다. `panelColors`는 앱 브랜드 색이 따로 있을 때만 쓴다.
+- **본문:** 이용 흐름과 이용 전 안내만 쓴다. 기능 설명을 되풀이하지 않는다. AI·결제·연령·개인정보 안내는 디자인을 이유로 줄이거나 빼지 않는다.
+- **영어 페이지:** 영어 화면이 있으면 `screens-en/`을 쓴다. 한국어 화면을 쓰면 `alt`에 `(Korean)`을 붙이고 `availabilityNote`로 알린다.
+
+`released` 앱에 스토어 링크나 기능 화면 3개가 없으면, 또는 정의되지 않은 항목이 있으면 빌드가 실패한다(`src/content.config.ts`).
 
 ## 새 앱 추가
 
-apps ko/en md + legal 4개 md + 이미지 추가가 전부. 코드 수정 불필요. frontmatter 필수 항목은 기존 `colorwalk` 참고.
+apps ko/en md + legal 4개 md + 이미지 추가가 전부. 코드 수정 불필요. frontmatter는 영상이 있으면 `closetimo`, 없으면 `devlingo`를 참고.
 
 ## 검증
 
