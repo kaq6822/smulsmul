@@ -33,7 +33,7 @@ These terms govern the **PERSOWITH (페르소윗)** app and website (the “Serv
 2. Your answers to individual personality test questions are never shown to friends or other users.
 3. Anyone who opens your invite link can see your nickname and character (if visible) without signing up. Links work for 30 days after they are created.
 4. Friends can answer questions about each other. The person described sees how many friends answered and the average, and **by using a reveal ticket can see a friend's nickname and result.** You can delete your result about a friend at any time, and you can turn off friends describing you in Settings.
-5. In “Guess Each Other” (서로 맞히기), friends choose their own answers to the same situation questions and guess the other's. **Once both have guessed, your answers and guesses are shown to the two of you question by question.** If either of you deletes your guesses or turns this off in Settings, neither can see the result.
+5. In “Guess Each Other” (서로 맞히기), friends choose their own answers to the same situation questions and guess the other's. **Once both have guessed, your answers and guesses are shown to the two of you question by question.** If either of you deletes your guesses or turns this off in Settings, neither can see the result. After an open result is deleted, you cannot guess with that friend again.
 6. If you remove or block a friend, you can no longer see each other's chemistry, and the results you made about each other and your guesses are deleted. We do not notify the other person of a block.
 7. Please be considerate when sharing results that include someone else, such as chemistry cards. We cannot recall images already shared elsewhere.
 

@@ -27,7 +27,7 @@ lastUpdated: 2026-12-30
 | Personality tests | Answers to each question, time taken, trait scores, character, test version | Calculating results and chemistry, checking test quality | Separate consent |
 | Friends and play | Friendships and relationship type, invite links, block list, visibility settings, balance game answers | Chemistry, rankings, comparing choices with friends | Contract |
 | How friends see you | Trait scores from your answers about a friend, time taken, who described whom, reveal records. **Your choice on each question is not stored** | Showing how friends see a person, improving scoring | Contract |
-| Guess Each Other | Your own answers to situation questions, your guesses of a friend's answers, who guessed about whom, question version, time saved | Comparing and showing each other's answers and guesses | Contract |
+| Guess Each Other | Your own answers to situation questions, your guesses of a friend's answers, who guessed about whom, question version, time saved, whether the answers were opened | Comparing and showing each other's answers and guesses | Contract |
 | AI reports (optional) | Trait scores, the average of how friends see you, character, chemistry score, chosen situation, the resulting report | Writing AI reports and showing them again | Separate consent |
 | Payments | Store, product ID, transaction ID, amount and currency, payment and refund times. **We never receive card numbers or other payment details** | Providing tickets, refunds, disputes | Contract, legal obligation |
 | Reports and enquiries | Reported user and reason, text you write, your email and message | Handling reports, support | Contract, legitimate interest |
@@ -58,7 +58,7 @@ Before you sign up, answers are sent to the server only to be scored and are not
 
 A relationship report created by a friend may contain descriptions based on your scores and character. If you turn chemistry off, new ones cannot be created. Your result about a friend may be averaged with other friends' results and used in that friend's personal report, without saying who described them. Removing or blocking a friend deletes the results you made about each other and your guesses in Guess Each Other.
 
-Your own answers in Guess Each Other are saved once and reused with other friends. If you change them, results that are already open show the new answers. If you delete your guesses or turn the setting off, neither of you can see the result. Your own answers are still kept until you delete your account; to have them deleted earlier, use the contact in Section 7. Answers and guesses in Guess Each Other are not sent to AI.
+Your own answers in Guess Each Other are saved once and reused with other friends. If you change them, results that are already open show the new answers. If you turn the setting off, neither of you can see the result. If one of you deletes an open result, both sets of guesses are deleted, and because you have already seen each other's answers you cannot guess with that friend again. Your own answers are still kept until you delete your account; to have them deleted earlier, use the contact in Section 7. Answers and guesses in Guess Each Other are not sent to AI.
 
 ## 4. Retention and deletion
 
