@@ -19,6 +19,7 @@ const {
   tagline,
   icon,
   featureGraphic,
+  youtubeId,
   screenshots,
   playStoreUrl,
   appStoreUrl,
@@ -126,6 +127,26 @@ const legalLinks = [
             </div>
           ))}
         </div>
+      </section>
+    )
+  }
+
+  <!-- 소개 영상 -->
+  {
+    youtubeId && (
+      <section class="mx-auto max-w-5xl px-5 py-8">
+        <h2 class="text-2xl font-bold text-slate-900">{strings.video}</h2>
+        <iframe
+          src={`https://www.youtube-nocookie.com/embed/${youtubeId}`}
+          title={`${name} · ${strings.video}`}
+          width="1024"
+          height="576"
+          class="mx-auto mt-6 aspect-video h-auto w-full max-w-3xl rounded-2xl border border-slate-100"
+          loading="lazy"
+          allow="encrypted-media; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        />
       </section>
     )
   }

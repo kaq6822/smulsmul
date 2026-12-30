@@ -10,6 +10,8 @@ const apps = defineCollection({
     tagline: z.string(),
     icon: z.string().optional(),
     featureGraphic: z.object({ src: z.string(), alt: z.string() }).optional(),
+    // YouTube 영상 ID (watch?v= 뒤의 11자)
+    youtubeId: z.string().regex(/^[\w-]{11}$/).optional(),
     screenshots: z.array(z.union([
       z.string(),
       z.object({ src: z.string(), alt: z.string() }),
