@@ -2,10 +2,24 @@
 name: Closetimo
 tagline: Wear, care for, and keep your wardrobe longer
 icon: /images/closetimo/icon.png
+featureGraphic:
+  src: /images/closetimo/store-ko/feature-graphic.webp
+  alt: 'Closetimo feature graphic in Korean: remembers how many times you wore it and when to wash it, with a coat, shirt, sweater, and jeans'
+youtubeId: 8L6PYw73imo
 screenshots:
-  - /images/closetimo/screen-home.png
-  - /images/closetimo/screen-wardrobe.png
-  - /images/closetimo/screen-laundry.png
+  - src: /images/closetimo/store-ko/01-home.webp
+    alt: Home screen for logging today's outfit and checking the laundry basket (Korean)
+  - src: /images/closetimo/store-ko/02-wardrobe.webp
+    alt: Wardrobe screen with type, season, and status filters (Korean)
+  - src: /images/closetimo/store-ko/03-wear.webp
+    alt: Item detail screen for a cable-knit sweater with a button to log a wear (Korean)
+  - src: /images/closetimo/store-ko/04-laundry.webp
+    alt: Laundry basket screen grouping clothes by color and care method (Korean)
+  - src: /images/closetimo/store-ko/05-reminder.webp
+    alt: Settings screen with toggles for laundry, weekly report, and unworn-item reminders (Korean)
+  - src: /images/closetimo/store-ko/06-local.webp
+    alt: Screen for adding an item with a photo and a name, no sign-up needed (Korean)
+appStoreUrl: https://apps.apple.com/app/id6832180046
 supportEmail: smulsmul2020@gmail.com
 status: released
 order: 4
@@ -17,6 +31,8 @@ features:
     description: Record everything you wore today in one go, pick a date, and undo a mistake right away.
   - title: Laundry at the right time
     description: Wear counts and wash cycles show what needs care, and the laundry basket lets you finish a batch together.
+  - title: Only the reminders you want
+    description: Get notified about laundry, your weekly wear log, and clothes you haven't worn in a while, at the time you choose. Reminders are scheduled on your device, and each type can be turned on or off.
   - title: A wardrobe that's easy to search
     description: Narrow down by type, purpose, tag, or search, and view only what you can wear right now.
   - title: An archive that keeps your history
