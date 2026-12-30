@@ -1,3 +1,4 @@
+@import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
 
@@ -9,6 +10,12 @@
 
 html {
   scroll-behavior: smooth;
+}
+
+/* 한국어가 단어 중간에서 줄바꿈되지 않게 한다. */
+:lang(ko) {
+  word-break: keep-all;
+  overflow-wrap: break-word;
 }
 
 /* 긴 문서와 표를 작은 화면에서도 읽을 수 있게 유지한다. */
