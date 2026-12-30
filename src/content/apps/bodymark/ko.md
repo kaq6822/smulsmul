@@ -1,8 +1,11 @@
 ---
 name: 바디마크
 tagline: 회원의 레슨과 자세 변화를 한 곳에
+lead: "필라테스·요가·피트니스 강사가 회원의 수업과 자세 변화를 기록하는 앱입니다."
 icon: /images/bodymark/icon.png
 supportEmail: smulsmul2020@gmail.com
+status: preview
+availabilityNote: "출시를 준비하고 있습니다."
 order: 6
 themeColor: '#16766E'
 features:
@@ -15,8 +18,6 @@ features:
   - title: 레슨 동영상 기록
     description: 수업 중 촬영한 동영상을 레슨에 연결하고 앱에서 다시 재생합니다.
 ---
-
-**바디마크(BodyMark)** 는 필라테스·요가·피트니스 강사가 회원의 수업과 자세 변화를 기록하는 앱입니다. 수업 전후나 정기 촬영 때 같은 방향의 사진을 남겨두면 다음 레슨에서 이전 기록을 쉽게 찾아볼 수 있습니다.
 
 ## 수업 흐름에 맞춰 기록하세요
 

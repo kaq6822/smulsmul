@@ -1,8 +1,11 @@
 ---
 name: BodyMark
 tagline: Member lessons and posture progress in one place
+lead: "Helps Pilates, yoga, and fitness instructors keep track of lessons and changes in posture."
 icon: /images/bodymark/icon.png
 supportEmail: smulsmul2020@gmail.com
+status: preview
+availabilityNote: "We are preparing to launch."
 order: 6
 themeColor: '#16766E'
 features:
@@ -15,8 +18,6 @@ features:
   - title: Lesson videos
     description: Attach videos recorded during a session to its lesson record and play them back in the app.
 ---
-
-**BodyMark** helps Pilates, yoga, and fitness instructors keep track of lessons and changes in posture. Take photos from the same angles before or after a lesson, or at regular intervals, so you can find and compare them at the next session.
 
 ## Record what fits the lesson
 

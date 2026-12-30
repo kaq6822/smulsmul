@@ -4,9 +4,10 @@ import { basePathOf, localizePath, t, type Lang } from '../lib/i18n';
 interface Props {
   lang: Lang;
   notFound?: boolean;
+  colors?: { background: string; text: string };
 }
 
-const { lang } = Astro.props;
+const { lang, colors } = Astro.props;
 const strings = t(lang);
 
 const basePath = Astro.props.notFound ? '/' : basePathOf(Astro.url.pathname);
@@ -14,18 +15,26 @@ const toggleHref = localizePath(basePath, lang === 'ko' ? 'en' : 'ko');
 const homeHref = localizePath('/', lang);
 ---
 
-<header class="border-b border-slate-100">
+<header
+  class:list={[!colors && 'border-b border-slate-100']}
+  style={colors && `background:${colors.background};color:${colors.text}`}
+>
   <div
     class="mx-auto flex max-w-5xl items-center justify-between px-5 py-4"
   >
-    <a href={homeHref} class="text-lg font-bold tracking-tight text-slate-900">
-      smulsmul<span class="text-indigo-500">.</span>
+    <a href={homeHref} class:list={['text-lg font-bold tracking-tight', !colors && 'text-slate-900']}>
+      smulsmul<span class:list={[!colors && 'text-indigo-500']}>.</span>
     </a>
     <nav class="flex items-center gap-4 text-sm">
       <a
         href={toggleHref}
         data-set-lang={lang === 'ko' ? 'en' : 'ko'}
-        class="rounded-full border border-slate-200 px-3 py-1 text-slate-600 transition hover:border-slate-300 hover:text-slate-900"
+        class:list={[
+          'rounded-full border px-3 py-1 transition',
+          colors
+            ? 'border-current hover:underline'
+            : 'border-slate-200 text-slate-600 hover:border-slate-300 hover:text-slate-900',
+        ]}
         >{strings.langToggle}</a
       >
     </nav>

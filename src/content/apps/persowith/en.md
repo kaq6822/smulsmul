@@ -1,42 +1,43 @@
 ---
 name: PERSOWITH
 tagline: Your personality, our chemistry
+lead: "Turn your personality into a character and explore your chemistry with friends."
 icon: /images/persowith/icon.png
+heroScreens:
+  - src: /images/persowith/screens-ko/ranking.webp
+    alt: "Chemistry ranking of friends (Korean)"
+  - src: /images/persowith/screens-ko/home.webp
+    alt: "Home screen with your character and today's chemistry (Korean)"
+  - src: /images/persowith/screens-ko/report.webp
+    alt: "Choosing a situation for an AI report (Korean)"
 supportEmail: smulsmul2020@gmail.com
 status: preview
 availabilityNote: We are preparing to launch. For ages 14 and over. The app is in Korean.
 order: 7
 themeColor: '#FF7D5C'
-featureGraphic:
-  src: /images/persowith/feature-graphic.png
-  alt: The eleven PERSOWITH characters, each with its own shape and expression
-screenshots:
-  - src: /images/persowith/phone-01-home.png
-    alt: Home screen with your character and today's chemistry
-  - src: /images/persowith/phone-02-chemistry.png
-    alt: Two characters overlapping to reveal a chemistry score
-  - src: /images/persowith/phone-03-ranking.png
-    alt: Chemistry ranking of friends
-  - src: /images/persowith/phone-04-play.png
-    alt: Today's balance game and the character collection
-  - src: /images/persowith/phone-05-report.png
-    alt: Choosing a situation for an AI report
 features:
   - title: Your character in 20 questions
     description: Answer a test built from public personality research and meet the one of eleven characters most like you. No sign-up needed.
+    screen:
+      src: /images/persowith/screens-ko/character.webp
+      alt: "Test result with your character and traits (Korean)"
   - title: Chemistry with friends
     description: Send a link. When your friend answers, your characters overlap and your chemistry score opens. Switch between friend, couple, family and coworker.
-  - title: What you share, where you differ
-    description: Compare your traits side by side and get a line that works for the two of you.
+    screen:
+      src: /images/persowith/screens-ko/chemistry.webp
+      alt: "Two characters and their chemistry score (Korean)"
   - title: Something new every day
     description: See who you click with today and compare answers to a daily balance question.
+    screen:
+      src: /images/persowith/screens-ko/play.webp
+      alt: "Balance game result and friends' choices (Korean)"
+  - title: What you share, where you differ
+    description: Compare your traits side by side and get a line that works for the two of you.
   - title: Character collection
     description: Your collection fills up as you meet friends' characters.
   - title: AI reports
     description: Pick a situation such as love, travel or conflict and AI writes about you or the two of you. The first report is free.
 ---
-
-**PERSOWITH (페르소윗)** turns your personality into a character and lets you explore chemistry with friends. It started from a simple idea: everyone has a different shape, and a relationship is where two shapes overlap.
 
 ## How it works
 

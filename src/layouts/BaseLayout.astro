@@ -9,9 +9,11 @@ interface Props {
   title: string;
   description?: string;
   notFound?: boolean;
+  /** 첫 화면이 색 배경인 페이지에서 헤더를 같은 색으로 잇는다. */
+  headerColors?: { background: string; text: string };
 }
 
-const { lang, title, description, notFound = false } = Astro.props;
+const { lang, title, description, notFound = false, headerColors } = Astro.props;
 const strings = t(lang);
 const desc = description ?? strings.siteDescription;
 
@@ -88,7 +90,7 @@ const base = withBase('');
     </script>
   </head>
   <body class="min-h-dvh bg-white text-slate-800 antialiased flex flex-col">
-    <Header lang={lang} notFound={notFound} />
+    <Header lang={lang} notFound={notFound} colors={headerColors} />
     <main class="flex-1">
       <slot />
     </main>

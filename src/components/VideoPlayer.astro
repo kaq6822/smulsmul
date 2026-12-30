@@ -1,0 +1,59 @@
+---
+import { t, withBase, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+  name: string;
+  video: { youtubeId: string; poster: string; duration: string };
+}
+
+const { lang, name, video } = Astro.props;
+const label = `${name} ${t(lang).playVideo}`;
+---
+
+<!-- 누르기 전에는 YouTube에 연결하지 않는다. 스크립트가 없으면 YouTube로 이동한다. -->
+<a
+  href={`https://www.youtube.com/watch?v=${video.youtubeId}`}
+  data-youtube={video.youtubeId}
+  data-title={`${name} ${t(lang).introVideo}`}
+  aria-label={`${label} (${video.duration})`}
+  class="group relative block aspect-video overflow-hidden rounded-2xl shadow-[0_24px_60px_rgba(20,34,30,.28)] sm:rounded-3xl"
+>
+  <img
+    src={withBase(video.poster)}
+    alt=""
+    width="1600"
+    height="900"
+    class="h-full w-full object-cover"
+  />
+  <span
+    class="absolute left-1/2 top-1/2 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[#1f2421] text-white transition group-hover:scale-105 sm:h-20 sm:w-20"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" class="h-8 w-8 sm:h-10 sm:w-10" aria-hidden="true">
+      <path d="M8.5 6v12l10-6z"></path>
+    </svg>
+  </span>
+  <span class="absolute bottom-3 right-3 rounded-md bg-[#1f2421] px-2 py-0.5 text-sm font-semibold text-white">
+    {video.duration}
+  </span>
+</a>
+
+<script>
+  document.querySelectorAll<HTMLAnchorElement>('a[data-youtube]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      // 새 탭으로 열기 등은 기본 동작을 유지한다.
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const frame = document.createElement('iframe');
+      frame.src = `https://www.youtube-nocookie.com/embed/${link.dataset.youtube}?autoplay=1&playsinline=1&rel=0`;
+      frame.title = link.dataset.title ?? '';
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; web-share';
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      frame.allowFullscreen = true;
+      frame.className = link.className;
+      frame.classList.add('w-full');
+      link.replaceWith(frame);
+      frame.focus();
+    });
+  });
+</script>

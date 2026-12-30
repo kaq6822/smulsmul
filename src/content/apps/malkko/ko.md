@@ -1,40 +1,45 @@
 ---
 name: 말꼬
 tagline: 매일 한 마디, 말이 트이는 영어
+lead: "익숙한 문장을 고르는 대신, 내 이야기를 영어 문장으로 직접 만드는 학습 앱입니다."
 icon: /images/malkko/icon.png
+heroScreens:
+  - src: /images/malkko/screens-ko/opic.webp
+    alt: "배경 설문을 고르는 OPIc 모의시험 응시 설정 화면"
+  - src: /images/malkko/screens-ko/home.webp
+    alt: "오늘의 학습 미션이 보이는 홈 화면"
+  - src: /images/malkko/screens-ko/vocab-study.webp
+    alt: "새 단어를 확인하는 단어 학습 화면"
 supportEmail: smulsmul2020@gmail.com
-status: released
-availabilityNote: Google 또는 Apple 계정으로 가입하고 무료로 레벨 진단과 체험 학습을 해 볼 수 있습니다.
+status: preview
+availabilityNote: "출시를 준비하고 있습니다. 출시되면 Google 또는 Apple 계정으로 가입하고 무료로 레벨 진단과 체험 학습을 해 볼 수 있습니다."
 order: 5
 themeColor: '#FF7A2F'
-featureGraphic:
-  src: /images/malkko/feature-graphic.png
-  alt: 꼬미와 함께하는 말꼬 영어 학습. AI 튜터와 OPIc 프리토킹
-screenshots:
-  - src: /images/malkko/phone-01-home.png
-    alt: 오늘 탭의 학습 미션과 연속 학습 기록
-  - src: /images/malkko/phone-02-learn.png
-    alt: 학습 탭의 맞춤 학습 경로와 단원 진도
-  - src: /images/malkko/phone-03-talk.png
-    alt: 주말을 주제로 영어 답변을 주고받는 OPIc 프리토킹
 features:
   - title: 내 답변에서 시작하는 진단
     description: 문장을 알아보는 능력과 직접 만드는 능력을 살펴보고, 진단 결과를 레벨 포스터로 공유할 수 있습니다.
-  - title: 한 문장씩 이어가는 코칭
-    description: 먼저 직접 써보고, 짧은 단서로 다시 고친 뒤, 다른 주어와 상황에 적용합니다.
+    screen:
+      src: /images/malkko/screens-ko/diag-result.webp
+      alt: "영어 레벨과 잘한 점, 연습할 점을 보여 주는 진단 결과 화면"
   - title: 나에게 맞는 학습 경로
     description: 진단과 누적 학습 기록을 바탕으로 연습·복습·새로운 상황의 문제를 이어갑니다.
-  - title: 다시 꺼내 쓰는 기억 카드
-    description: 배운 표현과 반복되는 실수를 기록하고, 시간이 지난 뒤 다시 만들어봅니다.
+    screen:
+      src: /images/malkko/screens-ko/learn.webp
+      alt: "맞춤 단원과 진도가 보이는 학습 경로 화면"
   - title: 영어로 이어가는 프리토킹
     description: 일상과 OPIc 주제로 영어 답변을 직접 쓰고, 후속 질문과 교정을 받습니다. 영어 답변은 원할 때 소리로 들을 수 있습니다.
+    screen:
+      src: /images/malkko/screens-ko/talk.webp
+      alt: "영화를 주제로 답변하고 교정을 받는 프리토킹 화면"
+  - title: 한 문장씩 이어가는 코칭
+    description: 먼저 직접 써보고, 짧은 단서로 다시 고친 뒤, 다른 주어와 상황에 적용합니다.
+  - title: 다시 꺼내 쓰는 기억 카드
+    description: 배운 표현과 반복되는 실수를 기록하고, 시간이 지난 뒤 다시 만들어봅니다.
   - title: OPIc 모의시험
     description: 40분 동안 12개 또는 15개 문항을 듣고 답해 보세요. 제출한 답변 텍스트를 바탕으로 AI 추정 등급과 다음 연습에 쓸 피드백을 받습니다.
   - title: 쌓여가는 학습 기록
     description: 진단 결과, 학습 진도, 저장한 단어와 대화 기록을 내 계정에서 이어봅니다.
 ---
-
-**말꼬(Malkko)** 는 영어 문장을 직접 만들어보는 개인 학습 서비스입니다. 익숙한 문장을 고르는 데서 한 걸음 더 나아가, 내 이야기를 영어로 만드는 연습을 돕습니다.
 
 ## 한 문장을 만들고, 다른 장면에서도 써보기
 
