@@ -1,5 +1,6 @@
 ---
 import { t, type Lang } from '../lib/i18n';
+import { seller } from '../lib/seller';
 
 interface Props {
   lang: Lang;
@@ -16,8 +17,8 @@ const year = new Date().getFullYear();
   >
     <p>
       <a
-        href="mailto:smulsmul2020@gmail.com"
-        class="hover:text-slate-700 hover:underline">smulsmul2020@gmail.com</a
+        href={`mailto:${seller.email}`}
+        class="hover:text-slate-700 hover:underline">{seller.email}</a
       >
     </p>
     <p>{strings.footerBusinessInfo}</p>

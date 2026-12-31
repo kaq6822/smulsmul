@@ -1,8 +1,9 @@
 ---
-import { getEntry, render, type CollectionEntry } from 'astro:content';
+import { getEntry, type CollectionEntry } from 'astro:content';
 import BaseLayout from './BaseLayout.astro';
 import { formatDate, localizePath, t, withBase, type Lang } from '../lib/i18n';
 import { legalDocuments } from '../lib/routes';
+import { fillSeller } from '../lib/seller';
 
 interface Props {
   lang: Lang;
@@ -16,7 +17,8 @@ const { name, supportEmail, icon } = entry.data;
 
 // 지원 문서가 있는 앱은 본문을 렌더링하고, 없으면 기본 문의 안내만 보여준다.
 const doc = await getEntry('support', `${slug}/${lang}`);
-const Content = doc ? (await render(doc)).Content : null;
+// 판매자 정보는 렌더링이 끝난 HTML에 넣는다. Markdown 단계에서 넣으면 콘텐츠 캐시에 옛 값이 남는다.
+const content = doc?.rendered && fillSeller(doc.rendered.html, lang);
 const documents = await legalDocuments(slug, lang);
 ---
 
@@ -57,10 +59,8 @@ const documents = await legalDocuments(slug, lang);
       )
     }
     {
-      Content ? (
-        <article class="prose prose-slate mt-8 max-w-none">
-          <Content />
-        </article>
+      content ? (
+        <article class="prose prose-slate mt-8 max-w-none" set:html={content} />
       ) : (
         <p class="mt-6 leading-relaxed text-slate-600">
           {strings.contactDescription}

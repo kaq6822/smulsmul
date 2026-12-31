@@ -19,6 +19,7 @@ smulsmul 모바일 앱들의 랜딩 페이지, 개인정보처리방침, 지원 
 /apps/<app>/operations/  운영·장애 대응 정책 (문서가 있는 앱만)
 /apps/<app>/support/     지원·문의
 /en/...                  영어판
+/seller.json             판매자 정보 (앱이 실행 중에 읽음, 고치는 곳은 AGENTS.md의 "판매자 정보")
 ```
 
 내부 링크와 이미지 경로는 `src/lib/i18n.ts`의 `withBase()` / `localizePath()`를 통해 base 접두사가 자동으로 붙습니다. 콘텐츠 frontmatter에는 base 없이 `/images/...` 형태로 적으면 됩니다.

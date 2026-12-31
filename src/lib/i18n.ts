@@ -1,4 +1,9 @@
+import { sellerInfo } from './seller';
+
 export type Lang = 'ko' | 'en';
+
+const sellerKo = sellerInfo('ko');
+const sellerEn = sellerInfo('en');
 
 export const ui = {
   ko: {
@@ -41,7 +46,7 @@ export const ui = {
     notFoundDescription: '주소가 잘못되었거나 삭제된 페이지입니다.',
     langToggle: 'English',
     footerOwner: '스물스물',
-    footerBusinessInfo: '상호 스물스물 · 대표 강범준 · 사업자등록번호 815-31-01725',
+    footerBusinessInfo: `상호 ${sellerKo.name} · 대표 ${sellerKo.representative} · 사업자등록번호 ${sellerKo.businessNumber}`,
     footerRights: 'All rights reserved.',
   },
   en: {
@@ -85,7 +90,7 @@ export const ui = {
     langToggle: '한국어',
     footerOwner: 'smulsmul',
     footerBusinessInfo:
-      'smulsmul · Representative: Beomjun Kang · Business Registration No. 815-31-01725',
+      `${sellerEn.name} · Representative: ${sellerEn.representative} · Business Registration No. ${sellerEn.businessNumber}`,
     footerRights: 'All rights reserved.',
   },
 } as const;
