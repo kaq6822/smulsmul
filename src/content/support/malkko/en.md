@@ -6,7 +6,7 @@ lastUpdated: 2026-12-29
 
 Sign up in the app with a Google or Apple account (ages 14 and older; users under 19 need a guardian's consent to subscribe). A free account includes one level assessment and one trial lesson; a Malkko Premium subscription unlocks all learning features. Contact us at the address below with any questions.
 
-**smulsmul2020@gmail.com**
+**{{seller.email}}**
 
 ## Errors, outages, and security reports
 
@@ -56,9 +56,10 @@ See the Generative AI Notice, Privacy Policy, Terms of Service, Paid Service & B
 
 ## Business information
 
-- Business name: smulsmul
-- Representative and privacy contact: Beomjun Kang
-- Business Registration No.: 815-31-01725
-- Mail-order Business Registration No.: 2026-경기김포-6056
-- Phone: 070-8028-2415
-- Email: smulsmul2020@gmail.com
+- Business name: {{seller.name}}
+- Representative and privacy contact: {{seller.representative}}
+- Business Registration No.: {{seller.businessNumber}}
+- Mail-order Business Registration No.: {{seller.mailOrderNumber}}
+- Address: {{seller.address}}
+- Phone: {{seller.phone}}
+- Email: {{seller.email}}
