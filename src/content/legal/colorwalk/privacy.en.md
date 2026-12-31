@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy
 type: privacy
-effectiveDate: 2026-12-26
+effectiveDate: 2026-12-31
 ---
 
 This Privacy Policy applies to **ColorWalk** (the "App"), a mobile application provided free of charge (with in-app advertising) by **smulsmul** (Representative: Beomjun Kang; the "Service Provider"). The Service Provider values your privacy and complies with applicable data protection laws.
@@ -50,7 +50,7 @@ These identifiers are **pseudonymous** — they are not linked to directly ident
 - **Google Timeline file**: You can choose a Google Timeline file that you exported yourself to fill in locations for photos that have none. This works even when "Save photo locations" is off. The App reads the file only on your device, saves only the locations of your photos and the routes for days that have photos, and deletes the temporary copy it made once the import finishes. The App does not access your Google account.
 - **Device backups**: If you use iCloud or Android device backup, records stored in the App (including photo locations and routes) may be included in your own backup. Photos may be included in iCloud backups and are excluded from Android cloud backups. Backups are handled by Apple or Google according to your device settings, and the Service Provider cannot access them.
 - The App may request **camera and photo library permissions** in order to take or import photos. These permissions are used only when you use those features, and the remaining features continue to work if you decline.
-- The App may also request **notification permission** for the daily reminder that tells you the color of the day. This is requested only when you turn the reminder on yourself in the settings screen (off by default), and the notification is **scheduled and shown entirely on your device**. No information is sent to any server to deliver it, and the notification content does not include your photos or records. The remaining features continue to work if you decline.
+- The App may also request **notification permission** for the daily reminder that tells you the color of the day. This is requested only when you turn the reminder on yourself, either in the settings screen or when the App offers it after you find the color of the day (from version 1.5.1); it is off by default, and the notification is **scheduled and shown entirely on your device**. No information is sent to any server to deliver it, and the notification content does not include your photos or records. The remaining features continue to work if you decline.
 
 ## 3. Third-party services
 
