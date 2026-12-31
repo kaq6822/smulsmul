@@ -10,8 +10,8 @@ export const seller = {
   businessNumber: '815-31-01725',
   mailOrderNumber: '2026-경기김포-6056',
   mailOrderAgency: '경기도 김포시',
-  // 새 사업장 주소가 확정될 때까지 비워 둔다. 채울 때 아래 sellerEn.address도 함께 채운다.
-  address: '',
+  // 바꿀 때 아래 sellerEn.address도 함께 바꾼다.
+  address: '경기도 김포시 조리미로 42, B동 2층 201호',
   phone: '070-8028-2415',
   email: 'smulsmul2020@gmail.com',
 };
@@ -22,7 +22,7 @@ type Seller = typeof seller;
 const sellerEn: Partial<Seller> = {
   name: 'smulsmul',
   representative: 'Beomjun Kang',
-  address: '',
+  address: '201, 2F, Bldg. B, 42 Jorimi-ro, Gimpo-si, Gyeonggi-do, Republic of Korea',
   phone: seller.phone.replace(/^0/, '+82-'),
 };
 

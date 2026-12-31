@@ -1,5 +1,4 @@
 ---
-# 본문의 주소 줄은 임시로 직접 적은 값이다. 새 사업장 주소가 나오면 {{seller.address}}로 바꾼다 (AGENTS.md "판매자 정보").
 lastUpdated: 2026-12-25
 ---
 
@@ -42,6 +41,6 @@ Email us with the subject “PERSOWITH privacy request”, your nickname, ID and
 - Representative and privacy officer: {{seller.representative}}
 - Business Registration No.: {{seller.businessNumber}}
 - Mail-order Business Registration No.: {{seller.mailOrderNumber}}
-- Address: 201, 2F, Bldg. B, 42 Jorimi-ro, Gimpo-si, Gyeonggi-do, Republic of Korea
+- Address: {{seller.address}}
 - Phone: {{seller.phone}}
 - Email: {{seller.email}}

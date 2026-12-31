@@ -40,7 +40,7 @@ Astro v5 + Tailwind CSS v4(vite 플러그인), 정적 빌드, 한국어 기본 +
 상호·대표자·신고번호·주소·전화는 `src/lib/seller.ts` 한 곳에서만 고친다. 앱이 실행 중에 읽는 `https://smulsmul.com/seller.json`, 말꼬·페르소윗 지원 페이지, 푸터에 함께 반영된다. 지원 문서에는 값을 직접 쓰지 않고 `{{seller.phone}}`처럼 쓴다.
 
 - `/seller.json`의 URL·항목 이름·`schemaVersion`은 배포된 앱이 의존하므로 바꾸지 않는다. 값은 모두 문자열이고, 빈 문자열이면 화면에서 그 줄을 숨긴다.
-- **새 사업장 주소가 나오면:** ① `src/lib/seller.ts`의 `seller.address`와 `sellerEn.address`(영어 표기)를 함께 채운다. ② `src/content/support/persowith/{ko,en}.md`에 직접 적힌 주소를 `{{seller.address}}`로 바꾸고 frontmatter의 안내 주석을 지운다. 말꼬 지원 페이지는 ①만으로 주소가 표시된다. ③ Google Play·App Store의 판매자 정보는 스토어에서 따로 고친다.
+- **사업장 주소가 바뀌면:** `src/lib/seller.ts`의 `seller.address`와 `sellerEn.address`(영어 표기)를 함께 고친다. Google Play·App Store의 판매자 정보는 스토어에서 따로 고친다.
 - 법적 문서 본문과 앱별 `supportEmail`은 이 값을 쓰지 않는다. 상호·대표자·사업자등록번호·이메일이 바뀌면 따로 고친다.
 
 ## 새 앱 추가

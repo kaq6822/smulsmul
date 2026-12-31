@@ -1,5 +1,4 @@
 ---
-# 본문의 주소 줄은 임시로 직접 적은 값이다. 새 사업장 주소가 나오면 {{seller.address}}로 바꾼다 (AGENTS.md "판매자 정보").
 lastUpdated: 2026-12-25
 ---
 
@@ -42,6 +41,6 @@ lastUpdated: 2026-12-25
 - 대표자·개인정보 보호책임자: {{seller.representative}}
 - 사업자등록번호: {{seller.businessNumber}}
 - 통신판매업 신고번호: {{seller.mailOrderNumber}}
-- 주소: 경기도 김포시 조리미로 42, B동 2층 201호
+- 주소: {{seller.address}}
 - 전화: {{seller.phone}}
 - 이메일: {{seller.email}}
